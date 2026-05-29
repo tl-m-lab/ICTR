@@ -1,0 +1,19 @@
+{
+  "experiment": "Exp0_normal",
+  "nodes": 30,
+  "hosts": 25,
+  "cycles": 100,
+  "kendall_tau": 0.6533,
+  "spearman_rho": 0.8108,
+  "calibration_shift": {
+    "mean_shift": 0.006180188655853236,
+    "var_shift": -0.00015234003199083223,
+    "ks_statistic": 0.44
+  },
+  "mean_false_positive_rate": 0.0,
+  "isolated_nodes": [],
+  "avg_T_J": 0.6108,
+  "avg_T_B": 0.7901,
+  "avg_T_I": 0.1925,
+  "behavior_noise_sigma": 0.05
+}

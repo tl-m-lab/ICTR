@@ -1,0 +1,65 @@
+{
+  "8a_low": {
+    "description": "\u4f4e\u533a\u5206\u5ea6(\u76f2\u533a\u573a\u666f\u6a21\u62df)",
+    "behavior_noise_sigma": 0.05,
+    "behavior_base_spread": 0.35,
+    "honest_T_B_mean": 0.7154,
+    "malicious_T_B_mean": 0.8221,
+    "T_B_separation": -0.1067,
+    "honest_T_J_mean": 0.6037,
+    "malicious_T_J_mean": 0.2466,
+    "T_J_separation": 0.3571,
+    "isolation_coverage": 1.0,
+    "false_positive_rate": 0.0,
+    "isolated_malicious": [
+      "h21",
+      "h22",
+      "h23",
+      "h24",
+      "h25"
+    ],
+    "isolated_honest": []
+  },
+  "8b_high": {
+    "description": "\u9ad8\u533a\u5206\u5ea6(\u6b63\u5e38\u573a\u666f)",
+    "behavior_noise_sigma": 0.15,
+    "behavior_base_spread": 0.5,
+    "honest_T_B_mean": 0.8835,
+    "malicious_T_B_mean": 0.9764,
+    "T_B_separation": -0.0929,
+    "honest_T_J_mean": 0.7214,
+    "malicious_T_J_mean": 0.2929,
+    "T_J_separation": 0.4285,
+    "isolation_coverage": 1.0,
+    "false_positive_rate": 0.0,
+    "isolated_malicious": [
+      "h21",
+      "h22",
+      "h23",
+      "h24",
+      "h25"
+    ],
+    "isolated_honest": []
+  },
+  "8c_ultra": {
+    "description": "\u8d85\u9ad8\u533a\u5206\u5ea6(\u5f3a\u4fe1\u53f7\u573a\u666f)",
+    "behavior_noise_sigma": 0.25,
+    "behavior_base_spread": 0.6,
+    "honest_T_B_mean": 0.9075,
+    "malicious_T_B_mean": 0.9798,
+    "T_B_separation": -0.0723,
+    "honest_T_J_mean": 0.7382,
+    "malicious_T_J_mean": 0.2939,
+    "T_J_separation": 0.4443,
+    "isolation_coverage": 1.0,
+    "false_positive_rate": 0.0,
+    "isolated_malicious": [
+      "h21",
+      "h22",
+      "h23",
+      "h24",
+      "h25"
+    ],
+    "isolated_honest": []
+  }
+}

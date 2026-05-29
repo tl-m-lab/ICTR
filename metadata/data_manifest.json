@@ -1,0 +1,4621 @@
+{
+  "manifest_version": "1.0",
+  "generated_at": "2026-05-28T15:49:07.041497",
+  "project": "Enhancing Trust-Aware Routing with Identity Credentials in SDN via GNN",
+  "data_sources": {
+    "phase4_fixed": {
+      "exists": true,
+      "experiments": {
+        "audit_gcn_tau_20260528": {
+          "display_name": "audit_gcn_tau_20260528",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "audit_gcn_tau_20260528_154504",
+          "latest_timestamp": "154504",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "audit_gcn_tau_20260528_154504",
+              "timestamp": "154504",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 3927,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\audit_gcn_tau_20260528_154504"
+            }
+          ]
+        },
+        "exp0_normal_20260521": {
+          "display_name": "exp0_normal_20260521",
+          "total_runs": 4,
+          "multi_seed_runs": 0,
+          "latest_run": "exp0_normal_20260521_181529",
+          "latest_timestamp": "181529",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp0_normal_20260521_174538",
+              "timestamp": "174538",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 419,
+              "detail_bytes": 198378,
+              "path": "experiments\\results\\phase4_fixed\\exp0_normal_20260521_174538"
+            },
+            {
+              "run_id": "exp0_normal_20260521_174630",
+              "timestamp": "174630",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 422,
+              "detail_bytes": 198380,
+              "path": "experiments\\results\\phase4_fixed\\exp0_normal_20260521_174630"
+            },
+            {
+              "run_id": "exp0_normal_20260521_174631",
+              "timestamp": "174631",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 422,
+              "detail_bytes": 198409,
+              "path": "experiments\\results\\phase4_fixed\\exp0_normal_20260521_174631"
+            },
+            {
+              "run_id": "exp0_normal_20260521_181529",
+              "timestamp": "181529",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 437,
+              "detail_bytes": 206156,
+              "path": "experiments\\results\\phase4_fixed\\exp0_normal_20260521_181529"
+            }
+          ]
+        },
+        "exp0_normal_20260527": {
+          "display_name": "exp0_normal_20260527",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp0_normal_20260527_162157",
+          "latest_timestamp": "162157",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp0_normal_20260527_162157",
+              "timestamp": "162157",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 437,
+              "detail_bytes": 206170,
+              "path": "experiments\\results\\phase4_fixed\\exp0_normal_20260527_162157"
+            }
+          ]
+        },
+        "exp1_cold_start_20260521": {
+          "display_name": "exp1_cold_start_20260521",
+          "total_runs": 4,
+          "multi_seed_runs": 0,
+          "latest_run": "exp1_cold_start_20260521_181529",
+          "latest_timestamp": "181529",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp1_cold_start_20260521_174538",
+              "timestamp": "174538",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp1_cold_start_20260521_174538"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_174631",
+              "timestamp": "174631",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp1_cold_start_20260521_174631"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_174632",
+              "timestamp": "174632",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp1_cold_start_20260521_174632"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_181529",
+              "timestamp": "181529",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp1_cold_start_20260521_181529"
+            }
+          ]
+        },
+        "exp1_cold_start_20260527": {
+          "display_name": "exp1_cold_start_20260527",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp1_cold_start_20260527_162158",
+          "latest_timestamp": "162158",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp1_cold_start_20260527_162158",
+              "timestamp": "162158",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp1_cold_start_20260527_162158"
+            }
+          ]
+        },
+        "exp2_cert_lifecycle_20260521": {
+          "display_name": "exp2_cert_lifecycle_20260521",
+          "total_runs": 2,
+          "multi_seed_runs": 0,
+          "latest_run": "exp2_cert_lifecycle_20260521_181530",
+          "latest_timestamp": "181530",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp2_cert_lifecycle_20260521_174539",
+              "timestamp": "174539",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2849,
+              "detail_bytes": 63382,
+              "path": "experiments\\results\\phase4_fixed\\exp2_cert_lifecycle_20260521_174539"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260521_181530",
+              "timestamp": "181530",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2966,
+              "detail_bytes": 66073,
+              "path": "experiments\\results\\phase4_fixed\\exp2_cert_lifecycle_20260521_181530"
+            }
+          ]
+        },
+        "exp2_cert_lifecycle_20260522": {
+          "display_name": "exp2_cert_lifecycle_20260522",
+          "total_runs": 4,
+          "multi_seed_runs": 0,
+          "latest_run": "exp2_cert_lifecycle_20260522_161738",
+          "latest_timestamp": "161738",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp2_cert_lifecycle_20260522_161735",
+              "timestamp": "161735",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2972,
+              "detail_bytes": 66108,
+              "path": "experiments\\results\\phase4_fixed\\exp2_cert_lifecycle_20260522_161735"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260522_161736",
+              "timestamp": "161736",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2982,
+              "detail_bytes": 66134,
+              "path": "experiments\\results\\phase4_fixed\\exp2_cert_lifecycle_20260522_161736"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260522_161737",
+              "timestamp": "161737",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2976,
+              "detail_bytes": 66383,
+              "path": "experiments\\results\\phase4_fixed\\exp2_cert_lifecycle_20260522_161737"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260522_161738",
+              "timestamp": "161738",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2973,
+              "detail_bytes": 66126,
+              "path": "experiments\\results\\phase4_fixed\\exp2_cert_lifecycle_20260522_161738"
+            }
+          ]
+        },
+        "exp2_cert_lifecycle_20260527": {
+          "display_name": "exp2_cert_lifecycle_20260527",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp2_cert_lifecycle_20260527_162159",
+          "latest_timestamp": "162159",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp2_cert_lifecycle_20260527_162159",
+              "timestamp": "162159",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2961,
+              "detail_bytes": 65940,
+              "path": "experiments\\results\\phase4_fixed\\exp2_cert_lifecycle_20260527_162159"
+            }
+          ]
+        },
+        "Exp2_证书生命周期_multi_seed_20260522": {
+          "display_name": "Exp2_证书生命周期_multi_seed_20260522",
+          "total_runs": 1,
+          "multi_seed_runs": 1,
+          "latest_run": "Exp2_证书生命周期_multi_seed_20260522_161738",
+          "latest_timestamp": "161738",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "Exp2_证书生命周期_multi_seed_20260522_161738",
+              "timestamp": "161738",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 17693,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\Exp2_证书生命周期_multi_seed_20260522_161738"
+            }
+          ]
+        },
+        "exp3_layered_defense_20260521": {
+          "display_name": "exp3_layered_defense_20260521",
+          "total_runs": 10,
+          "multi_seed_runs": 0,
+          "latest_run": "exp3_layered_defense_20260521_181531",
+          "latest_timestamp": "181531",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp3_layered_defense_20260521_173851",
+              "timestamp": "173851",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2589,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260521_173851"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_173906",
+              "timestamp": "173906",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2586,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260521_173906"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_174336",
+              "timestamp": "174336",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2475,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260521_174336"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_174351",
+              "timestamp": "174351",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2474,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260521_174351"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_174540",
+              "timestamp": "174540",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2476,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260521_174540"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_174633",
+              "timestamp": "174633",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2474,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260521_174633"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_174634",
+              "timestamp": "174634",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2475,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260521_174634"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_174635",
+              "timestamp": "174635",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2472,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260521_174635"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_174636",
+              "timestamp": "174636",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2472,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260521_174636"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_181531",
+              "timestamp": "181531",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2591,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260521_181531"
+            }
+          ]
+        },
+        "exp3_layered_defense_20260522": {
+          "display_name": "exp3_layered_defense_20260522",
+          "total_runs": 5,
+          "multi_seed_runs": 0,
+          "latest_run": "exp3_layered_defense_20260522_161744",
+          "latest_timestamp": "161744",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp3_layered_defense_20260522_161739",
+              "timestamp": "161739",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2587,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260522_161739"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260522_161740",
+              "timestamp": "161740",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2588,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260522_161740"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260522_161742",
+              "timestamp": "161742",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2589,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260522_161742"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260522_161743",
+              "timestamp": "161743",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2589,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260522_161743"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260522_161744",
+              "timestamp": "161744",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2587,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260522_161744"
+            }
+          ]
+        },
+        "exp3_layered_defense_20260527": {
+          "display_name": "exp3_layered_defense_20260527",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp3_layered_defense_20260527_162202",
+          "latest_timestamp": "162202",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp3_layered_defense_20260527_162202",
+              "timestamp": "162202",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2596,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_layered_defense_20260527_162202"
+            }
+          ]
+        },
+        "exp3_low_density_layered_defense_20260527": {
+          "display_name": "exp3_low_density_layered_defense_20260527",
+          "total_runs": 5,
+          "multi_seed_runs": 0,
+          "latest_run": "exp3_low_density_layered_defense_20260527_173641",
+          "latest_timestamp": "173641",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp3_low_density_layered_defense_20260527_173633",
+              "timestamp": "173633",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2192,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_low_density_layered_defense_20260527_173633"
+            },
+            {
+              "run_id": "exp3_low_density_layered_defense_20260527_173635",
+              "timestamp": "173635",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2192,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_low_density_layered_defense_20260527_173635"
+            },
+            {
+              "run_id": "exp3_low_density_layered_defense_20260527_173637",
+              "timestamp": "173637",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2192,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_low_density_layered_defense_20260527_173637"
+            },
+            {
+              "run_id": "exp3_low_density_layered_defense_20260527_173639",
+              "timestamp": "173639",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2192,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_low_density_layered_defense_20260527_173639"
+            },
+            {
+              "run_id": "exp3_low_density_layered_defense_20260527_173641",
+              "timestamp": "173641",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2192,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp3_low_density_layered_defense_20260527_173641"
+            }
+          ]
+        },
+        "Exp3_分层防御_multi_seed_20260522": {
+          "display_name": "Exp3_分层防御_multi_seed_20260522",
+          "total_runs": 1,
+          "multi_seed_runs": 1,
+          "latest_run": "Exp3_分层防御_multi_seed_20260522_161744",
+          "latest_timestamp": "161744",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "Exp3_分层防御_multi_seed_20260522_161744",
+              "timestamp": "161744",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 15468,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\Exp3_分层防御_multi_seed_20260522_161744"
+            }
+          ]
+        },
+        "Exp3lo_低密度分层防御_multi_seed_20260527": {
+          "display_name": "Exp3lo_低密度分层防御_multi_seed_20260527",
+          "total_runs": 1,
+          "multi_seed_runs": 1,
+          "latest_run": "Exp3lo_低密度分层防御_multi_seed_20260527_173641",
+          "latest_timestamp": "173641",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "Exp3lo_低密度分层防御_multi_seed_20260527_173641",
+              "timestamp": "173641",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 12928,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\Exp3lo_低密度分层防御_multi_seed_20260527_173641"
+            }
+          ]
+        },
+        "exp4_ablation_20260521": {
+          "display_name": "exp4_ablation_20260521",
+          "total_runs": 2,
+          "multi_seed_runs": 0,
+          "latest_run": "exp4_ablation_20260521_181532",
+          "latest_timestamp": "181532",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp4_ablation_20260521_174541",
+              "timestamp": "174541",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1416,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp4_ablation_20260521_174541"
+            },
+            {
+              "run_id": "exp4_ablation_20260521_181532",
+              "timestamp": "181532",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1480,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp4_ablation_20260521_181532"
+            }
+          ]
+        },
+        "exp4_ablation_20260522": {
+          "display_name": "exp4_ablation_20260522",
+          "total_runs": 4,
+          "multi_seed_runs": 0,
+          "latest_run": "exp4_ablation_20260522_161748",
+          "latest_timestamp": "161748",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp4_ablation_20260522_161745",
+              "timestamp": "161745",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1480,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp4_ablation_20260522_161745"
+            },
+            {
+              "run_id": "exp4_ablation_20260522_161746",
+              "timestamp": "161746",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1478,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp4_ablation_20260522_161746"
+            },
+            {
+              "run_id": "exp4_ablation_20260522_161747",
+              "timestamp": "161747",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1479,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp4_ablation_20260522_161747"
+            },
+            {
+              "run_id": "exp4_ablation_20260522_161748",
+              "timestamp": "161748",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1480,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp4_ablation_20260522_161748"
+            }
+          ]
+        },
+        "Exp4_消融实验_multi_seed_20260522": {
+          "display_name": "Exp4_消融实验_multi_seed_20260522",
+          "total_runs": 1,
+          "multi_seed_runs": 1,
+          "latest_run": "Exp4_消融实验_multi_seed_20260522_161748",
+          "latest_timestamp": "161748",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "Exp4_消融实验_multi_seed_20260522_161748",
+              "timestamp": "161748",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 8905,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\Exp4_消融实验_multi_seed_20260522_161748"
+            }
+          ]
+        },
+        "exp5_extreme_20260521": {
+          "display_name": "exp5_extreme_20260521",
+          "total_runs": 5,
+          "multi_seed_runs": 0,
+          "latest_run": "exp5_extreme_20260521_181532",
+          "latest_timestamp": "181532",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp5_extreme_20260521_174541",
+              "timestamp": "174541",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6500,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp5_extreme_20260521_174541"
+            },
+            {
+              "run_id": "exp5_extreme_20260521_174637",
+              "timestamp": "174637",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6500,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp5_extreme_20260521_174637"
+            },
+            {
+              "run_id": "exp5_extreme_20260521_174638",
+              "timestamp": "174638",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6498,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp5_extreme_20260521_174638"
+            },
+            {
+              "run_id": "exp5_extreme_20260521_181252",
+              "timestamp": "181252",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6783,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp5_extreme_20260521_181252"
+            },
+            {
+              "run_id": "exp5_extreme_20260521_181532",
+              "timestamp": "181532",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6788,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp5_extreme_20260521_181532"
+            }
+          ]
+        },
+        "exp5_extreme_20260522": {
+          "display_name": "exp5_extreme_20260522",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp5_extreme_20260522_161750",
+          "latest_timestamp": "161750",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp5_extreme_20260522_161748",
+              "timestamp": "161748",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6791,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp5_extreme_20260522_161748"
+            },
+            {
+              "run_id": "exp5_extreme_20260522_161749",
+              "timestamp": "161749",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6791,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp5_extreme_20260522_161749"
+            },
+            {
+              "run_id": "exp5_extreme_20260522_161750",
+              "timestamp": "161750",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6793,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp5_extreme_20260522_161750"
+            }
+          ]
+        },
+        "exp5_extreme_20260527": {
+          "display_name": "exp5_extreme_20260527",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp5_extreme_20260527_184216",
+          "latest_timestamp": "184216",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp5_extreme_20260527_184216",
+              "timestamp": "184216",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 7714,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp5_extreme_20260527_184216"
+            }
+          ]
+        },
+        "Exp5_极端情况_multi_seed_20260522": {
+          "display_name": "Exp5_极端情况_multi_seed_20260522",
+          "total_runs": 1,
+          "multi_seed_runs": 1,
+          "latest_run": "Exp5_极端情况_multi_seed_20260522_161750",
+          "latest_timestamp": "161750",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "Exp5_极端情况_multi_seed_20260522_161750",
+              "timestamp": "161750",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 39847,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\Exp5_极端情况_multi_seed_20260522_161750"
+            }
+          ]
+        },
+        "exp6_revocation_delay_20260521": {
+          "display_name": "exp6_revocation_delay_20260521",
+          "total_runs": 4,
+          "multi_seed_runs": 0,
+          "latest_run": "exp6_revocation_delay_20260521_181532",
+          "latest_timestamp": "181532",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp6_revocation_delay_20260521_173851",
+              "timestamp": "173851",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1344,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp6_revocation_delay_20260521_173851"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260521_174336",
+              "timestamp": "174336",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1282,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp6_revocation_delay_20260521_174336"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260521_174541",
+              "timestamp": "174541",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1283,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp6_revocation_delay_20260521_174541"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260521_181532",
+              "timestamp": "181532",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1342,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp6_revocation_delay_20260521_181532"
+            }
+          ]
+        },
+        "exp6_revocation_delay_20260522": {
+          "display_name": "exp6_revocation_delay_20260522",
+          "total_runs": 2,
+          "multi_seed_runs": 0,
+          "latest_run": "exp6_revocation_delay_20260522_161751",
+          "latest_timestamp": "161751",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp6_revocation_delay_20260522_161750",
+              "timestamp": "161750",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1341,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp6_revocation_delay_20260522_161750"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260522_161751",
+              "timestamp": "161751",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1342,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp6_revocation_delay_20260522_161751"
+            }
+          ]
+        },
+        "Exp6_吊销延迟_multi_seed_20260522": {
+          "display_name": "Exp6_吊销延迟_multi_seed_20260522",
+          "total_runs": 1,
+          "multi_seed_runs": 1,
+          "latest_run": "Exp6_吊销延迟_multi_seed_20260522_161751",
+          "latest_timestamp": "161751",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "Exp6_吊销延迟_multi_seed_20260522_161751",
+              "timestamp": "161751",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 8155,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\Exp6_吊销延迟_multi_seed_20260522_161751"
+            }
+          ]
+        },
+        "exp8_behavior_discriminability_20260521": {
+          "display_name": "exp8_behavior_discriminability_20260521",
+          "total_runs": 10,
+          "multi_seed_runs": 0,
+          "latest_run": "exp8_behavior_discriminability_20260521_181533",
+          "latest_timestamp": "181533",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp8_behavior_discriminability_20260521_173852",
+              "timestamp": "173852",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1705,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260521_173852"
+            },
+            {
+              "run_id": "exp8_behavior_discriminability_20260521_173917",
+              "timestamp": "173917",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1701,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260521_173917"
+            },
+            {
+              "run_id": "exp8_behavior_discriminability_20260521_173918",
+              "timestamp": "173918",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1700,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260521_173918"
+            },
+            {
+              "run_id": "exp8_behavior_discriminability_20260521_174336",
+              "timestamp": "174336",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1642,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260521_174336"
+            },
+            {
+              "run_id": "exp8_behavior_discriminability_20260521_174542",
+              "timestamp": "174542",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1631,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260521_174542"
+            },
+            {
+              "run_id": "exp8_behavior_discriminability_20260521_174638",
+              "timestamp": "174638",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1639,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260521_174638"
+            },
+            {
+              "run_id": "exp8_behavior_discriminability_20260521_174639",
+              "timestamp": "174639",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1641,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260521_174639"
+            },
+            {
+              "run_id": "exp8_behavior_discriminability_20260521_181252",
+              "timestamp": "181252",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1708,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260521_181252"
+            },
+            {
+              "run_id": "exp8_behavior_discriminability_20260521_181330",
+              "timestamp": "181330",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1702,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260521_181330"
+            },
+            {
+              "run_id": "exp8_behavior_discriminability_20260521_181533",
+              "timestamp": "181533",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1702,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260521_181533"
+            }
+          ]
+        },
+        "exp8_behavior_discriminability_20260522": {
+          "display_name": "exp8_behavior_discriminability_20260522",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp8_behavior_discriminability_20260522_161753",
+          "latest_timestamp": "161753",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp8_behavior_discriminability_20260522_161751",
+              "timestamp": "161751",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1703,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260522_161751"
+            },
+            {
+              "run_id": "exp8_behavior_discriminability_20260522_161752",
+              "timestamp": "161752",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1699,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260522_161752"
+            },
+            {
+              "run_id": "exp8_behavior_discriminability_20260522_161753",
+              "timestamp": "161753",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1701,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\exp8_behavior_discriminability_20260522_161753"
+            }
+          ]
+        },
+        "Exp8_行为区分度对照_multi_seed_20260522": {
+          "display_name": "Exp8_行为区分度对照_multi_seed_20260522",
+          "total_runs": 1,
+          "multi_seed_runs": 1,
+          "latest_run": "Exp8_行为区分度对照_multi_seed_20260522_161753",
+          "latest_timestamp": "161753",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "Exp8_行为区分度对照_multi_seed_20260522_161753",
+              "timestamp": "161753",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 10024,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4_fixed\\Exp8_行为区分度对照_multi_seed_20260522_161753"
+            }
+          ]
+        }
+      }
+    },
+    "phase4": {
+      "exists": true,
+      "experiments": {
+        "exp0_control_20260519": {
+          "display_name": "exp0_control_20260519",
+          "total_runs": 2,
+          "multi_seed_runs": 0,
+          "latest_run": "exp0_control_20260519_094955",
+          "latest_timestamp": "094955",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp0_control_20260519_094523",
+              "timestamp": "094523",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": true,
+              "summary_bytes": 649,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp0_control_20260519_094523"
+            },
+            {
+              "run_id": "exp0_control_20260519_094955",
+              "timestamp": "094955",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 720,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp0_control_20260519_094955"
+            }
+          ]
+        },
+        "exp0_normal_20260513": {
+          "display_name": "exp0_normal_20260513",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp0_normal_20260513_135149",
+          "latest_timestamp": "135149",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp0_normal_20260513_112940",
+              "timestamp": "112940",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 343,
+              "detail_bytes": 161199,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260513_112940"
+            },
+            {
+              "run_id": "exp0_normal_20260513_134344",
+              "timestamp": "134344",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 398,
+              "detail_bytes": 198143,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260513_134344"
+            },
+            {
+              "run_id": "exp0_normal_20260513_135149",
+              "timestamp": "135149",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 344,
+              "detail_bytes": 198153,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260513_135149"
+            }
+          ]
+        },
+        "exp0_normal_20260515": {
+          "display_name": "exp0_normal_20260515",
+          "total_runs": 4,
+          "multi_seed_runs": 0,
+          "latest_run": "exp0_normal_20260515_165604",
+          "latest_timestamp": "165604",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp0_normal_20260515_145640",
+              "timestamp": "145640",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 383,
+              "detail_bytes": 198290,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260515_145640"
+            },
+            {
+              "run_id": "exp0_normal_20260515_163909",
+              "timestamp": "163909",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 385,
+              "detail_bytes": 198261,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260515_163909"
+            },
+            {
+              "run_id": "exp0_normal_20260515_165313",
+              "timestamp": "165313",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 384,
+              "detail_bytes": 198299,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260515_165313"
+            },
+            {
+              "run_id": "exp0_normal_20260515_165604",
+              "timestamp": "165604",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 383,
+              "detail_bytes": 198364,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260515_165604"
+            }
+          ]
+        },
+        "exp0_normal_20260518": {
+          "display_name": "exp0_normal_20260518",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp0_normal_20260518_175410",
+          "latest_timestamp": "175410",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp0_normal_20260518_175054",
+              "timestamp": "175054",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 379,
+              "detail_bytes": 119575,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260518_175054"
+            },
+            {
+              "run_id": "exp0_normal_20260518_175055",
+              "timestamp": "175055",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 382,
+              "detail_bytes": 119561,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260518_175055"
+            },
+            {
+              "run_id": "exp0_normal_20260518_175410",
+              "timestamp": "175410",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 383,
+              "detail_bytes": 396414,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260518_175410"
+            }
+          ]
+        },
+        "exp0_normal_20260519": {
+          "display_name": "exp0_normal_20260519",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp0_normal_20260519_110644",
+          "latest_timestamp": "110644",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp0_normal_20260519_094522",
+              "timestamp": "094522",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 386,
+              "detail_bytes": 198250,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260519_094522"
+            },
+            {
+              "run_id": "exp0_normal_20260519_094523",
+              "timestamp": "094523",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 382,
+              "detail_bytes": 198329,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260519_094523"
+            },
+            {
+              "run_id": "exp0_normal_20260519_110644",
+              "timestamp": "110644",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 384,
+              "detail_bytes": 198366,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260519_110644"
+            }
+          ]
+        },
+        "exp0_normal_20260520": {
+          "display_name": "exp0_normal_20260520",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp0_normal_20260520_200357",
+          "latest_timestamp": "200357",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp0_normal_20260520_085630",
+              "timestamp": "085630",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 400,
+              "detail_bytes": 62829,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260520_085630"
+            },
+            {
+              "run_id": "exp0_normal_20260520_085907",
+              "timestamp": "085907",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 404,
+              "detail_bytes": 206082,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260520_085907"
+            },
+            {
+              "run_id": "exp0_normal_20260520_200357",
+              "timestamp": "200357",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 399,
+              "detail_bytes": 62836,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260520_200357"
+            }
+          ]
+        },
+        "exp0_normal_20260521": {
+          "display_name": "exp0_normal_20260521",
+          "total_runs": 9,
+          "multi_seed_runs": 0,
+          "latest_run": "exp0_normal_20260521_155215",
+          "latest_timestamp": "155215",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp0_normal_20260521_092620",
+              "timestamp": "092620",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 400,
+              "detail_bytes": 206111,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260521_092620"
+            },
+            {
+              "run_id": "exp0_normal_20260521_093548",
+              "timestamp": "093548",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 401,
+              "detail_bytes": 206118,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260521_093548"
+            },
+            {
+              "run_id": "exp0_normal_20260521_135208",
+              "timestamp": "135208",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 387,
+              "detail_bytes": 99787,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260521_135208"
+            },
+            {
+              "run_id": "exp0_normal_20260521_135500",
+              "timestamp": "135500",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 390,
+              "detail_bytes": 198404,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260521_135500"
+            },
+            {
+              "run_id": "exp0_normal_20260521_135856",
+              "timestamp": "135856",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 389,
+              "detail_bytes": 198400,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260521_135856"
+            },
+            {
+              "run_id": "exp0_normal_20260521_143117",
+              "timestamp": "143117",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 389,
+              "detail_bytes": 198437,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260521_143117"
+            },
+            {
+              "run_id": "exp0_normal_20260521_145056",
+              "timestamp": "145056",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 389,
+              "detail_bytes": 198453,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260521_145056"
+            },
+            {
+              "run_id": "exp0_normal_20260521_154831",
+              "timestamp": "154831",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 404,
+              "detail_bytes": 62842,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260521_154831"
+            },
+            {
+              "run_id": "exp0_normal_20260521_155215",
+              "timestamp": "155215",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 408,
+              "detail_bytes": 206151,
+              "path": "experiments\\results\\phase4\\exp0_normal_20260521_155215"
+            }
+          ]
+        },
+        "exp1_cold_start_20260513": {
+          "display_name": "exp1_cold_start_20260513",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp1_cold_start_20260513_135150",
+          "latest_timestamp": "135150",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp1_cold_start_20260513_112940",
+              "timestamp": "112940",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 830,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260513_112940"
+            },
+            {
+              "run_id": "exp1_cold_start_20260513_134345",
+              "timestamp": "134345",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 899,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260513_134345"
+            },
+            {
+              "run_id": "exp1_cold_start_20260513_135150",
+              "timestamp": "135150",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 899,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260513_135150"
+            }
+          ]
+        },
+        "exp1_cold_start_20260515": {
+          "display_name": "exp1_cold_start_20260515",
+          "total_runs": 4,
+          "multi_seed_runs": 0,
+          "latest_run": "exp1_cold_start_20260515_165604",
+          "latest_timestamp": "165604",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp1_cold_start_20260515_145640",
+              "timestamp": "145640",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260515_145640"
+            },
+            {
+              "run_id": "exp1_cold_start_20260515_163910",
+              "timestamp": "163910",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260515_163910"
+            },
+            {
+              "run_id": "exp1_cold_start_20260515_165314",
+              "timestamp": "165314",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260515_165314"
+            },
+            {
+              "run_id": "exp1_cold_start_20260515_165604",
+              "timestamp": "165604",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260515_165604"
+            }
+          ]
+        },
+        "exp1_cold_start_20260518": {
+          "display_name": "exp1_cold_start_20260518",
+          "total_runs": 7,
+          "multi_seed_runs": 0,
+          "latest_run": "exp1_cold_start_20260518_185843",
+          "latest_timestamp": "185843",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp1_cold_start_20260518_161429",
+              "timestamp": "161429",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260518_161429"
+            },
+            {
+              "run_id": "exp1_cold_start_20260518_175053",
+              "timestamp": "175053",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260518_175053"
+            },
+            {
+              "run_id": "exp1_cold_start_20260518_175055",
+              "timestamp": "175055",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260518_175055"
+            },
+            {
+              "run_id": "exp1_cold_start_20260518_175906",
+              "timestamp": "175906",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260518_175906"
+            },
+            {
+              "run_id": "exp1_cold_start_20260518_185841",
+              "timestamp": "185841",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260518_185841"
+            },
+            {
+              "run_id": "exp1_cold_start_20260518_185842",
+              "timestamp": "185842",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260518_185842"
+            },
+            {
+              "run_id": "exp1_cold_start_20260518_185843",
+              "timestamp": "185843",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260518_185843"
+            }
+          ]
+        },
+        "exp1_cold_start_20260519": {
+          "display_name": "exp1_cold_start_20260519",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp1_cold_start_20260519_110644",
+          "latest_timestamp": "110644",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp1_cold_start_20260519_110644",
+              "timestamp": "110644",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260519_110644"
+            }
+          ]
+        },
+        "exp1_cold_start_20260520": {
+          "display_name": "exp1_cold_start_20260520",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp1_cold_start_20260520_200358",
+          "latest_timestamp": "200358",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp1_cold_start_20260520_085630",
+              "timestamp": "085630",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260520_085630"
+            },
+            {
+              "run_id": "exp1_cold_start_20260520_085909",
+              "timestamp": "085909",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260520_085909"
+            },
+            {
+              "run_id": "exp1_cold_start_20260520_200358",
+              "timestamp": "200358",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260520_200358"
+            }
+          ]
+        },
+        "exp1_cold_start_20260521": {
+          "display_name": "exp1_cold_start_20260521",
+          "total_runs": 17,
+          "multi_seed_runs": 0,
+          "latest_run": "exp1_cold_start_20260521_160354",
+          "latest_timestamp": "160354",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp1_cold_start_20260521_092621",
+              "timestamp": "092621",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_092621"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_093548",
+              "timestamp": "093548",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_093548"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_135856",
+              "timestamp": "135856",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_135856"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_140830",
+              "timestamp": "140830",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_140830"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_140831",
+              "timestamp": "140831",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_140831"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_143117",
+              "timestamp": "143117",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_143117"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_145056",
+              "timestamp": "145056",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1080,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_145056"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_154842",
+              "timestamp": "154842",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_154842"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_155216",
+              "timestamp": "155216",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_155216"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_155318",
+              "timestamp": "155318",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_155318"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_155319",
+              "timestamp": "155319",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_155319"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_155320",
+              "timestamp": "155320",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_155320"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_160350",
+              "timestamp": "160350",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_160350"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_160351",
+              "timestamp": "160351",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_160351"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_160352",
+              "timestamp": "160352",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_160352"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_160353",
+              "timestamp": "160353",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_160353"
+            },
+            {
+              "run_id": "exp1_cold_start_20260521_160354",
+              "timestamp": "160354",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260521_160354"
+            }
+          ]
+        },
+        "exp1_cold_start_20260522": {
+          "display_name": "exp1_cold_start_20260522",
+          "total_runs": 9,
+          "multi_seed_runs": 0,
+          "latest_run": "exp1_cold_start_20260522_114303",
+          "latest_timestamp": "114303",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp1_cold_start_20260522_113926",
+              "timestamp": "113926",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260522_113926"
+            },
+            {
+              "run_id": "exp1_cold_start_20260522_113927",
+              "timestamp": "113927",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260522_113927"
+            },
+            {
+              "run_id": "exp1_cold_start_20260522_113928",
+              "timestamp": "113928",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260522_113928"
+            },
+            {
+              "run_id": "exp1_cold_start_20260522_114200",
+              "timestamp": "114200",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260522_114200"
+            },
+            {
+              "run_id": "exp1_cold_start_20260522_114201",
+              "timestamp": "114201",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260522_114201"
+            },
+            {
+              "run_id": "exp1_cold_start_20260522_114202",
+              "timestamp": "114202",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260522_114202"
+            },
+            {
+              "run_id": "exp1_cold_start_20260522_114301",
+              "timestamp": "114301",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260522_114301"
+            },
+            {
+              "run_id": "exp1_cold_start_20260522_114302",
+              "timestamp": "114302",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260522_114302"
+            },
+            {
+              "run_id": "exp1_cold_start_20260522_114303",
+              "timestamp": "114303",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1121,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_cold_start_20260522_114303"
+            }
+          ]
+        },
+        "exp1_multi_seed_20260518": {
+          "display_name": "exp1_multi_seed_20260518",
+          "total_runs": 1,
+          "multi_seed_runs": 1,
+          "latest_run": "exp1_multi_seed_20260518_185843",
+          "latest_timestamp": "185843",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp1_multi_seed_20260518_185843",
+              "timestamp": "185843",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 698,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_multi_seed_20260518_185843"
+            }
+          ]
+        },
+        "exp1_multi_seed_20260521": {
+          "display_name": "exp1_multi_seed_20260521",
+          "total_runs": 3,
+          "multi_seed_runs": 3,
+          "latest_run": "exp1_multi_seed_20260521_160354",
+          "latest_timestamp": "160354",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp1_multi_seed_20260521_140831",
+              "timestamp": "140831",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 698,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_multi_seed_20260521_140831"
+            },
+            {
+              "run_id": "exp1_multi_seed_20260521_155320",
+              "timestamp": "155320",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 751,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_multi_seed_20260521_155320"
+            },
+            {
+              "run_id": "exp1_multi_seed_20260521_160354",
+              "timestamp": "160354",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 751,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_multi_seed_20260521_160354"
+            }
+          ]
+        },
+        "exp1_multi_seed_20260522": {
+          "display_name": "exp1_multi_seed_20260522",
+          "total_runs": 3,
+          "multi_seed_runs": 3,
+          "latest_run": "exp1_multi_seed_20260522_114303",
+          "latest_timestamp": "114303",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp1_multi_seed_20260522_113928",
+              "timestamp": "113928",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 751,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_multi_seed_20260522_113928"
+            },
+            {
+              "run_id": "exp1_multi_seed_20260522_114202",
+              "timestamp": "114202",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 751,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_multi_seed_20260522_114202"
+            },
+            {
+              "run_id": "exp1_multi_seed_20260522_114303",
+              "timestamp": "114303",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 751,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp1_multi_seed_20260522_114303"
+            }
+          ]
+        },
+        "exp2_cert_lifecycle_20260513": {
+          "display_name": "exp2_cert_lifecycle_20260513",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp2_cert_lifecycle_20260513_135150",
+          "latest_timestamp": "135150",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp2_cert_lifecycle_20260513_112940",
+              "timestamp": "112940",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2764,
+              "detail_bytes": 63098,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260513_112940"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260513_134345",
+              "timestamp": "134345",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2849,
+              "detail_bytes": 63632,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260513_134345"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260513_135150",
+              "timestamp": "135150",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2849,
+              "detail_bytes": 63568,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260513_135150"
+            }
+          ]
+        },
+        "exp2_cert_lifecycle_20260515": {
+          "display_name": "exp2_cert_lifecycle_20260515",
+          "total_runs": 4,
+          "multi_seed_runs": 0,
+          "latest_run": "exp2_cert_lifecycle_20260515_165605",
+          "latest_timestamp": "165605",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp2_cert_lifecycle_20260515_145641",
+              "timestamp": "145641",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2848,
+              "detail_bytes": 63330,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260515_145641"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260515_163910",
+              "timestamp": "163910",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2852,
+              "detail_bytes": 63382,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260515_163910"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260515_165314",
+              "timestamp": "165314",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2846,
+              "detail_bytes": 63363,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260515_165314"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260515_165605",
+              "timestamp": "165605",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2844,
+              "detail_bytes": 63329,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260515_165605"
+            }
+          ]
+        },
+        "exp2_cert_lifecycle_20260519": {
+          "display_name": "exp2_cert_lifecycle_20260519",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp2_cert_lifecycle_20260519_110644",
+          "latest_timestamp": "110644",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp2_cert_lifecycle_20260519_110644",
+              "timestamp": "110644",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2847,
+              "detail_bytes": 63210,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260519_110644"
+            }
+          ]
+        },
+        "exp2_cert_lifecycle_20260520": {
+          "display_name": "exp2_cert_lifecycle_20260520",
+          "total_runs": 2,
+          "multi_seed_runs": 0,
+          "latest_run": "exp2_cert_lifecycle_20260520_200358",
+          "latest_timestamp": "200358",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp2_cert_lifecycle_20260520_085910",
+              "timestamp": "085910",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2979,
+              "detail_bytes": 66109,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260520_085910"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260520_200358",
+              "timestamp": "200358",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2973,
+              "detail_bytes": 13992,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260520_200358"
+            }
+          ]
+        },
+        "exp2_cert_lifecycle_20260521": {
+          "display_name": "exp2_cert_lifecycle_20260521",
+          "total_runs": 7,
+          "multi_seed_runs": 0,
+          "latest_run": "exp2_cert_lifecycle_20260521_155216",
+          "latest_timestamp": "155216",
+          "has_latest_summary": true,
+          "has_latest_detail": true,
+          "runs": [
+            {
+              "run_id": "exp2_cert_lifecycle_20260521_092621",
+              "timestamp": "092621",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2977,
+              "detail_bytes": 66114,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260521_092621"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260521_093550",
+              "timestamp": "093550",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2979,
+              "detail_bytes": 66100,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260521_093550"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260521_135857",
+              "timestamp": "135857",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2845,
+              "detail_bytes": 63336,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260521_135857"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260521_143118",
+              "timestamp": "143118",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2850,
+              "detail_bytes": 63170,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260521_143118"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260521_145056",
+              "timestamp": "145056",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2849,
+              "detail_bytes": 63379,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260521_145056"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260521_154842",
+              "timestamp": "154842",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2976,
+              "detail_bytes": 13973,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260521_154842"
+            },
+            {
+              "run_id": "exp2_cert_lifecycle_20260521_155216",
+              "timestamp": "155216",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": true,
+              "has_per_seed": false,
+              "summary_bytes": 2978,
+              "detail_bytes": 66085,
+              "path": "experiments\\results\\phase4\\exp2_cert_lifecycle_20260521_155216"
+            }
+          ]
+        },
+        "exp3_layered_defense_20260513": {
+          "display_name": "exp3_layered_defense_20260513",
+          "total_runs": 5,
+          "multi_seed_runs": 0,
+          "latest_run": "exp3_layered_defense_20260513_140713",
+          "latest_timestamp": "140713",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp3_layered_defense_20260513_112941",
+              "timestamp": "112941",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2215,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260513_112941"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260513_134346",
+              "timestamp": "134346",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2414,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260513_134346"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260513_135151",
+              "timestamp": "135151",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2422,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260513_135151"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260513_135721",
+              "timestamp": "135721",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2356,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260513_135721"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260513_140713",
+              "timestamp": "140713",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2371,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260513_140713"
+            }
+          ]
+        },
+        "exp3_layered_defense_20260515": {
+          "display_name": "exp3_layered_defense_20260515",
+          "total_runs": 4,
+          "multi_seed_runs": 0,
+          "latest_run": "exp3_layered_defense_20260515_165606",
+          "latest_timestamp": "165606",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp3_layered_defense_20260515_145641",
+              "timestamp": "145641",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2371,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260515_145641"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260515_163911",
+              "timestamp": "163911",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2369,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260515_163911"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260515_165315",
+              "timestamp": "165315",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2371,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260515_165315"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260515_165606",
+              "timestamp": "165606",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2371,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260515_165606"
+            }
+          ]
+        },
+        "exp3_layered_defense_20260518": {
+          "display_name": "exp3_layered_defense_20260518",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp3_layered_defense_20260518_183416",
+          "latest_timestamp": "183416",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp3_layered_defense_20260518_175054",
+              "timestamp": "175054",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2439,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260518_175054"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260518_175055",
+              "timestamp": "175055",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2439,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260518_175055"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260518_183416",
+              "timestamp": "183416",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2372,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260518_183416"
+            }
+          ]
+        },
+        "exp3_layered_defense_20260519": {
+          "display_name": "exp3_layered_defense_20260519",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp3_layered_defense_20260519_110645",
+          "latest_timestamp": "110645",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp3_layered_defense_20260519_110645",
+              "timestamp": "110645",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2384,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260519_110645"
+            }
+          ]
+        },
+        "exp3_layered_defense_20260520": {
+          "display_name": "exp3_layered_defense_20260520",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp3_layered_defense_20260520_200358",
+          "latest_timestamp": "200358",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp3_layered_defense_20260520_085631",
+              "timestamp": "085631",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2550,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260520_085631"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260520_085913",
+              "timestamp": "085913",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2481,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260520_085913"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260520_200358",
+              "timestamp": "200358",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2550,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260520_200358"
+            }
+          ]
+        },
+        "exp3_layered_defense_20260521": {
+          "display_name": "exp3_layered_defense_20260521",
+          "total_runs": 10,
+          "multi_seed_runs": 0,
+          "latest_run": "exp3_layered_defense_20260521_160159",
+          "latest_timestamp": "160159",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp3_layered_defense_20260521_092622",
+              "timestamp": "092622",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2481,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260521_092622"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_093552",
+              "timestamp": "093552",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2482,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260521_093552"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_135208",
+              "timestamp": "135208",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2474,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260521_135208"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_135501",
+              "timestamp": "135501",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2481,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260521_135501"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_135858",
+              "timestamp": "135858",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2481,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260521_135858"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_143118",
+              "timestamp": "143118",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2479,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260521_143118"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_145057",
+              "timestamp": "145057",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2480,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260521_145057"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_154842",
+              "timestamp": "154842",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2589,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260521_154842"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_155217",
+              "timestamp": "155217",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2595,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260521_155217"
+            },
+            {
+              "run_id": "exp3_layered_defense_20260521_160159",
+              "timestamp": "160159",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2588,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp3_layered_defense_20260521_160159"
+            }
+          ]
+        },
+        "exp4_ablation_20260513": {
+          "display_name": "exp4_ablation_20260513",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp4_ablation_20260513_135151",
+          "latest_timestamp": "135151",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp4_ablation_20260513_112942",
+              "timestamp": "112942",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1411,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260513_112942"
+            },
+            {
+              "run_id": "exp4_ablation_20260513_134346",
+              "timestamp": "134346",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1423,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260513_134346"
+            },
+            {
+              "run_id": "exp4_ablation_20260513_135151",
+              "timestamp": "135151",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1424,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260513_135151"
+            }
+          ]
+        },
+        "exp4_ablation_20260515": {
+          "display_name": "exp4_ablation_20260515",
+          "total_runs": 4,
+          "multi_seed_runs": 0,
+          "latest_run": "exp4_ablation_20260515_165606",
+          "latest_timestamp": "165606",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp4_ablation_20260515_145642",
+              "timestamp": "145642",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1412,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260515_145642"
+            },
+            {
+              "run_id": "exp4_ablation_20260515_163911",
+              "timestamp": "163911",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1414,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260515_163911"
+            },
+            {
+              "run_id": "exp4_ablation_20260515_165315",
+              "timestamp": "165315",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1417,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260515_165315"
+            },
+            {
+              "run_id": "exp4_ablation_20260515_165606",
+              "timestamp": "165606",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1416,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260515_165606"
+            }
+          ]
+        },
+        "exp4_ablation_20260518": {
+          "display_name": "exp4_ablation_20260518",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp4_ablation_20260518_183416",
+          "latest_timestamp": "183416",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp4_ablation_20260518_175054",
+              "timestamp": "175054",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1414,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260518_175054"
+            },
+            {
+              "run_id": "exp4_ablation_20260518_175055",
+              "timestamp": "175055",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1412,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260518_175055"
+            },
+            {
+              "run_id": "exp4_ablation_20260518_183416",
+              "timestamp": "183416",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1417,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260518_183416"
+            }
+          ]
+        },
+        "exp4_ablation_20260519": {
+          "display_name": "exp4_ablation_20260519",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp4_ablation_20260519_110645",
+          "latest_timestamp": "110645",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp4_ablation_20260519_110645",
+              "timestamp": "110645",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1412,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260519_110645"
+            }
+          ]
+        },
+        "exp4_ablation_20260520": {
+          "display_name": "exp4_ablation_20260520",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp4_ablation_20260520_200359",
+          "latest_timestamp": "200359",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp4_ablation_20260520_085631",
+              "timestamp": "085631",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1479,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260520_085631"
+            },
+            {
+              "run_id": "exp4_ablation_20260520_085915",
+              "timestamp": "085915",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1480,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260520_085915"
+            },
+            {
+              "run_id": "exp4_ablation_20260520_200359",
+              "timestamp": "200359",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1478,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260520_200359"
+            }
+          ]
+        },
+        "exp4_ablation_20260521": {
+          "display_name": "exp4_ablation_20260521",
+          "total_runs": 7,
+          "multi_seed_runs": 0,
+          "latest_run": "exp4_ablation_20260521_155218",
+          "latest_timestamp": "155218",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp4_ablation_20260521_092623",
+              "timestamp": "092623",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1478,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260521_092623"
+            },
+            {
+              "run_id": "exp4_ablation_20260521_093553",
+              "timestamp": "093553",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1479,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260521_093553"
+            },
+            {
+              "run_id": "exp4_ablation_20260521_135858",
+              "timestamp": "135858",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1414,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260521_135858"
+            },
+            {
+              "run_id": "exp4_ablation_20260521_143118",
+              "timestamp": "143118",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1413,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260521_143118"
+            },
+            {
+              "run_id": "exp4_ablation_20260521_145058",
+              "timestamp": "145058",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1413,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260521_145058"
+            },
+            {
+              "run_id": "exp4_ablation_20260521_154853",
+              "timestamp": "154853",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1480,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260521_154853"
+            },
+            {
+              "run_id": "exp4_ablation_20260521_155218",
+              "timestamp": "155218",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1479,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp4_ablation_20260521_155218"
+            }
+          ]
+        },
+        "exp5_extreme_20260513": {
+          "display_name": "exp5_extreme_20260513",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp5_extreme_20260513_135151",
+          "latest_timestamp": "135151",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp5_extreme_20260513_112943",
+              "timestamp": "112943",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2180,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260513_112943"
+            },
+            {
+              "run_id": "exp5_extreme_20260513_134347",
+              "timestamp": "134347",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2180,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260513_134347"
+            },
+            {
+              "run_id": "exp5_extreme_20260513_135151",
+              "timestamp": "135151",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2180,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260513_135151"
+            }
+          ]
+        },
+        "exp5_extreme_20260515": {
+          "display_name": "exp5_extreme_20260515",
+          "total_runs": 6,
+          "multi_seed_runs": 0,
+          "latest_run": "exp5_extreme_20260515_172154",
+          "latest_timestamp": "172154",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp5_extreme_20260515_145642",
+              "timestamp": "145642",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 2180,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260515_145642"
+            },
+            {
+              "run_id": "exp5_extreme_20260515_160834",
+              "timestamp": "160834",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6479,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260515_160834"
+            },
+            {
+              "run_id": "exp5_extreme_20260515_163911",
+              "timestamp": "163911",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6472,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260515_163911"
+            },
+            {
+              "run_id": "exp5_extreme_20260515_165315",
+              "timestamp": "165315",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6479,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260515_165315"
+            },
+            {
+              "run_id": "exp5_extreme_20260515_165607",
+              "timestamp": "165607",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6469,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260515_165607"
+            },
+            {
+              "run_id": "exp5_extreme_20260515_172154",
+              "timestamp": "172154",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6470,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260515_172154"
+            }
+          ]
+        },
+        "exp5_extreme_20260518": {
+          "display_name": "exp5_extreme_20260518",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp5_extreme_20260518_175907",
+          "latest_timestamp": "175907",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp5_extreme_20260518_175907",
+              "timestamp": "175907",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6496,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260518_175907"
+            }
+          ]
+        },
+        "exp5_extreme_20260519": {
+          "display_name": "exp5_extreme_20260519",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp5_extreme_20260519_110645",
+          "latest_timestamp": "110645",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp5_extreme_20260519_110645",
+              "timestamp": "110645",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6496,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260519_110645"
+            }
+          ]
+        },
+        "exp5_extreme_20260520": {
+          "display_name": "exp5_extreme_20260520",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp5_extreme_20260520_200359",
+          "latest_timestamp": "200359",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp5_extreme_20260520_085632",
+              "timestamp": "085632",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6778,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260520_085632"
+            },
+            {
+              "run_id": "exp5_extreme_20260520_085917",
+              "timestamp": "085917",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6785,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260520_085917"
+            },
+            {
+              "run_id": "exp5_extreme_20260520_200359",
+              "timestamp": "200359",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6777,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260520_200359"
+            }
+          ]
+        },
+        "exp5_extreme_20260521": {
+          "display_name": "exp5_extreme_20260521",
+          "total_runs": 7,
+          "multi_seed_runs": 0,
+          "latest_run": "exp5_extreme_20260521_155219",
+          "latest_timestamp": "155219",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp5_extreme_20260521_092623",
+              "timestamp": "092623",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6785,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260521_092623"
+            },
+            {
+              "run_id": "exp5_extreme_20260521_093554",
+              "timestamp": "093554",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6785,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260521_093554"
+            },
+            {
+              "run_id": "exp5_extreme_20260521_135858",
+              "timestamp": "135858",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6499,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260521_135858"
+            },
+            {
+              "run_id": "exp5_extreme_20260521_143118",
+              "timestamp": "143118",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6496,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260521_143118"
+            },
+            {
+              "run_id": "exp5_extreme_20260521_145058",
+              "timestamp": "145058",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6499,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260521_145058"
+            },
+            {
+              "run_id": "exp5_extreme_20260521_154853",
+              "timestamp": "154853",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6780,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260521_154853"
+            },
+            {
+              "run_id": "exp5_extreme_20260521_155219",
+              "timestamp": "155219",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 6782,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp5_extreme_20260521_155219"
+            }
+          ]
+        },
+        "exp6_revocation_delay_20260513": {
+          "display_name": "exp6_revocation_delay_20260513",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp6_revocation_delay_20260513_135152",
+          "latest_timestamp": "135152",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp6_revocation_delay_20260513_112945",
+              "timestamp": "112945",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1004,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260513_112945"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260513_134348",
+              "timestamp": "134348",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1006,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260513_134348"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260513_135152",
+              "timestamp": "135152",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1056,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260513_135152"
+            }
+          ]
+        },
+        "exp6_revocation_delay_20260515": {
+          "display_name": "exp6_revocation_delay_20260515",
+          "total_runs": 6,
+          "multi_seed_runs": 0,
+          "latest_run": "exp6_revocation_delay_20260515_172154",
+          "latest_timestamp": "172154",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp6_revocation_delay_20260515_145642",
+              "timestamp": "145642",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1230,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260515_145642"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260515_163912",
+              "timestamp": "163912",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1233,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260515_163912"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260515_165316",
+              "timestamp": "165316",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1234,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260515_165316"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260515_165608",
+              "timestamp": "165608",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1231,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260515_165608"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260515_171940",
+              "timestamp": "171940",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1013,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260515_171940"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260515_172154",
+              "timestamp": "172154",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1231,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260515_172154"
+            }
+          ]
+        },
+        "exp6_revocation_delay_20260518": {
+          "display_name": "exp6_revocation_delay_20260518",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp6_revocation_delay_20260518_161429",
+          "latest_timestamp": "161429",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp6_revocation_delay_20260518_161429",
+              "timestamp": "161429",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1233,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260518_161429"
+            }
+          ]
+        },
+        "exp6_revocation_delay_20260519": {
+          "display_name": "exp6_revocation_delay_20260519",
+          "total_runs": 1,
+          "multi_seed_runs": 0,
+          "latest_run": "exp6_revocation_delay_20260519_110645",
+          "latest_timestamp": "110645",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp6_revocation_delay_20260519_110645",
+              "timestamp": "110645",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1233,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260519_110645"
+            }
+          ]
+        },
+        "exp6_revocation_delay_20260520": {
+          "display_name": "exp6_revocation_delay_20260520",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp6_revocation_delay_20260520_200359",
+          "latest_timestamp": "200359",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp6_revocation_delay_20260520_085632",
+              "timestamp": "085632",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1115,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260520_085632"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260520_085917",
+              "timestamp": "085917",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1290,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260520_085917"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260520_200359",
+              "timestamp": "200359",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1115,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260520_200359"
+            }
+          ]
+        },
+        "exp6_revocation_delay_20260521": {
+          "display_name": "exp6_revocation_delay_20260521",
+          "total_runs": 7,
+          "multi_seed_runs": 0,
+          "latest_run": "exp6_revocation_delay_20260521_155219",
+          "latest_timestamp": "155219",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp6_revocation_delay_20260521_092624",
+              "timestamp": "092624",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1289,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260521_092624"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260521_093554",
+              "timestamp": "093554",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1287,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260521_093554"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260521_135858",
+              "timestamp": "135858",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1231,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260521_135858"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260521_143119",
+              "timestamp": "143119",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1230,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260521_143119"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260521_145058",
+              "timestamp": "145058",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1232,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260521_145058"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260521_154853",
+              "timestamp": "154853",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1115,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260521_154853"
+            },
+            {
+              "run_id": "exp6_revocation_delay_20260521_155219",
+              "timestamp": "155219",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 1288,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp6_revocation_delay_20260521_155219"
+            }
+          ]
+        },
+        "exp7_cross_baseline_20260514": {
+          "display_name": "exp7_cross_baseline_20260514",
+          "total_runs": 3,
+          "multi_seed_runs": 0,
+          "latest_run": "exp7_cross_baseline_20260514_143441",
+          "latest_timestamp": "143441",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp7_cross_baseline_20260514_142125",
+              "timestamp": "142125",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 3412,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260514_142125"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260514_142646",
+              "timestamp": "142646",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4314,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260514_142646"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260514_143441",
+              "timestamp": "143441",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4311,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260514_143441"
+            }
+          ]
+        },
+        "exp7_cross_baseline_20260515": {
+          "display_name": "exp7_cross_baseline_20260515",
+          "total_runs": 7,
+          "multi_seed_runs": 0,
+          "latest_run": "exp7_cross_baseline_20260515_175051",
+          "latest_timestamp": "175051",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp7_cross_baseline_20260515_163913",
+              "timestamp": "163913",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4308,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260515_163913"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260515_165319",
+              "timestamp": "165319",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4315,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260515_165319"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260515_165609",
+              "timestamp": "165609",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4315,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260515_165609"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260515_172155",
+              "timestamp": "172155",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4311,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260515_172155"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260515_172538",
+              "timestamp": "172538",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4310,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260515_172538"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260515_173821",
+              "timestamp": "173821",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4307,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260515_173821"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260515_175051",
+              "timestamp": "175051",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4316,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260515_175051"
+            }
+          ]
+        },
+        "exp7_cross_baseline_20260518": {
+          "display_name": "exp7_cross_baseline_20260518",
+          "total_runs": 12,
+          "multi_seed_runs": 0,
+          "latest_run": "exp7_cross_baseline_20260518_183415",
+          "latest_timestamp": "183415",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp7_cross_baseline_20260518_161426",
+              "timestamp": "161426",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4315,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260518_161426"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260518_161427",
+              "timestamp": "161427",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4314,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260518_161427"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260518_161428",
+              "timestamp": "161428",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4312,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260518_161428"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260518_161429",
+              "timestamp": "161429",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4309,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260518_161429"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260518_181232",
+              "timestamp": "181232",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4316,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260518_181232"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260518_181233",
+              "timestamp": "181233",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4319,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260518_181233"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260518_181234",
+              "timestamp": "181234",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4315,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260518_181234"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260518_181235",
+              "timestamp": "181235",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4316,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260518_181235"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260518_183412",
+              "timestamp": "183412",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4348,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260518_183412"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260518_183413",
+              "timestamp": "183413",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4343,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260518_183413"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260518_183414",
+              "timestamp": "183414",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4345,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260518_183414"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260518_183415",
+              "timestamp": "183415",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4350,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260518_183415"
+            }
+          ]
+        },
+        "exp7_cross_baseline_20260519": {
+          "display_name": "exp7_cross_baseline_20260519",
+          "total_runs": 2,
+          "multi_seed_runs": 0,
+          "latest_run": "exp7_cross_baseline_20260519_110647",
+          "latest_timestamp": "110647",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp7_cross_baseline_20260519_110646",
+              "timestamp": "110646",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4342,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260519_110646"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260519_110647",
+              "timestamp": "110647",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4338,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260519_110647"
+            }
+          ]
+        },
+        "exp7_cross_baseline_20260520": {
+          "display_name": "exp7_cross_baseline_20260520",
+          "total_runs": 2,
+          "multi_seed_runs": 0,
+          "latest_run": "exp7_cross_baseline_20260520_085921",
+          "latest_timestamp": "085921",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp7_cross_baseline_20260520_085632",
+              "timestamp": "085632",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4533,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260520_085632"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260520_085921",
+              "timestamp": "085921",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4527,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260520_085921"
+            }
+          ]
+        },
+        "exp7_cross_baseline_20260521": {
+          "display_name": "exp7_cross_baseline_20260521",
+          "total_runs": 23,
+          "multi_seed_runs": 0,
+          "latest_run": "exp7_cross_baseline_20260521_160403",
+          "latest_timestamp": "160403",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp7_cross_baseline_20260521_135209",
+              "timestamp": "135209",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4361,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_135209"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_135501",
+              "timestamp": "135501",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4349,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_135501"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_140832",
+              "timestamp": "140832",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4343,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_140832"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_140833",
+              "timestamp": "140833",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4353,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_140833"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_140834",
+              "timestamp": "140834",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4351,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_140834"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_140835",
+              "timestamp": "140835",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4354,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_140835"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_143119",
+              "timestamp": "143119",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4341,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_143119"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_143120",
+              "timestamp": "143120",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4345,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_143120"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_143121",
+              "timestamp": "143121",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4339,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_143121"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_154853",
+              "timestamp": "154853",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4528,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_154853"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_155305",
+              "timestamp": "155305",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4533,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_155305"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_155321",
+              "timestamp": "155321",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4526,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_155321"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_155322",
+              "timestamp": "155322",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4530,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_155322"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_155323",
+              "timestamp": "155323",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4529,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_155323"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_155324",
+              "timestamp": "155324",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4525,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_155324"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_155325",
+              "timestamp": "155325",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4528,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_155325"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_160215",
+              "timestamp": "160215",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4529,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_160215"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_160324",
+              "timestamp": "160324",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4539,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_160324"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_160356",
+              "timestamp": "160356",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4530,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_160356"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_160358",
+              "timestamp": "160358",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4531,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_160358"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_160359",
+              "timestamp": "160359",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4527,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_160359"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_160402",
+              "timestamp": "160402",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4530,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_160402"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260521_160403",
+              "timestamp": "160403",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4530,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260521_160403"
+            }
+          ]
+        },
+        "exp7_cross_baseline_20260522": {
+          "display_name": "exp7_cross_baseline_20260522",
+          "total_runs": 12,
+          "multi_seed_runs": 0,
+          "latest_run": "exp7_cross_baseline_20260522_114307",
+          "latest_timestamp": "114307",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp7_cross_baseline_20260522_113929",
+              "timestamp": "113929",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4530,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260522_113929"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260522_113930",
+              "timestamp": "113930",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4530,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260522_113930"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260522_113931",
+              "timestamp": "113931",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4525,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260522_113931"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260522_113932",
+              "timestamp": "113932",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4525,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260522_113932"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260522_114203",
+              "timestamp": "114203",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4533,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260522_114203"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260522_114204",
+              "timestamp": "114204",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4533,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260522_114204"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260522_114205",
+              "timestamp": "114205",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4532,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260522_114205"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260522_114206",
+              "timestamp": "114206",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4533,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260522_114206"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260522_114304",
+              "timestamp": "114304",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4536,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260522_114304"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260522_114305",
+              "timestamp": "114305",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4540,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260522_114305"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260522_114306",
+              "timestamp": "114306",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4530,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260522_114306"
+            },
+            {
+              "run_id": "exp7_cross_baseline_20260522_114307",
+              "timestamp": "114307",
+              "is_multi_seed": false,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 4525,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_cross_baseline_20260522_114307"
+            }
+          ]
+        },
+        "exp7_multi_seed_20260518": {
+          "display_name": "exp7_multi_seed_20260518",
+          "total_runs": 3,
+          "multi_seed_runs": 3,
+          "latest_run": "exp7_multi_seed_20260518_183415",
+          "latest_timestamp": "183415",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp7_multi_seed_20260518_161429",
+              "timestamp": "161429",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 3475,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_multi_seed_20260518_161429"
+            },
+            {
+              "run_id": "exp7_multi_seed_20260518_181235",
+              "timestamp": "181235",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 3509,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_multi_seed_20260518_181235"
+            },
+            {
+              "run_id": "exp7_multi_seed_20260518_183415",
+              "timestamp": "183415",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 3585,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_multi_seed_20260518_183415"
+            }
+          ]
+        },
+        "exp7_multi_seed_20260521": {
+          "display_name": "exp7_multi_seed_20260521",
+          "total_runs": 3,
+          "multi_seed_runs": 3,
+          "latest_run": "exp7_multi_seed_20260521_160404",
+          "latest_timestamp": "160404",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp7_multi_seed_20260521_140835",
+              "timestamp": "140835",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 3602,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_multi_seed_20260521_140835"
+            },
+            {
+              "run_id": "exp7_multi_seed_20260521_155325",
+              "timestamp": "155325",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 3846,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_multi_seed_20260521_155325"
+            },
+            {
+              "run_id": "exp7_multi_seed_20260521_160404",
+              "timestamp": "160404",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 3846,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_multi_seed_20260521_160404"
+            }
+          ]
+        },
+        "exp7_multi_seed_20260522": {
+          "display_name": "exp7_multi_seed_20260522",
+          "total_runs": 3,
+          "multi_seed_runs": 3,
+          "latest_run": "exp7_multi_seed_20260522_114307",
+          "latest_timestamp": "114307",
+          "has_latest_summary": true,
+          "has_latest_detail": false,
+          "runs": [
+            {
+              "run_id": "exp7_multi_seed_20260522_113932",
+              "timestamp": "113932",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 3852,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_multi_seed_20260522_113932"
+            },
+            {
+              "run_id": "exp7_multi_seed_20260522_114206",
+              "timestamp": "114206",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 3847,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_multi_seed_20260522_114206"
+            },
+            {
+              "run_id": "exp7_multi_seed_20260522_114307",
+              "timestamp": "114307",
+              "is_multi_seed": true,
+              "has_summary": true,
+              "has_detail": false,
+              "has_per_seed": false,
+              "summary_bytes": 3882,
+              "detail_bytes": 0,
+              "path": "experiments\\results\\phase4\\exp7_multi_seed_20260522_114307"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "statistics": {
+    "total_data_sources": 2,
+    "total_experiments": 84,
+    "total_runs": 334,
+    "total_multi_seed_runs": 23
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "2a_revoke": {
+    "sub_experiment": "2a_revoke",
+    "revoke_nodes": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5"
+    ],
+    "expire_nodes": [],
+    "revoke_at_cycle": 50,
+    "expire_at_cycle": 80,
+    "pre_revoke_T_J": {
+      "h1": 0.5755380887198169,
+      "h2": 0.5759609955954272,
+      "h3": 0.5740792352366169,
+      "h4": 0.57482103292224,
+      "h5": 0.5749707359480579
+    },
+    "post_revoke_T_J": {
+      "h1": 0.1882188618183136,
+      "h2": 0.1875404268503189,
+      "h3": 0.18764862418174744,
+      "h4": 0.18806247413158417,
+      "h5": 0.18789799511432648
+    },
+    "revoke_T_J_drop": {
+      "h1": 0.3873,
+      "h2": 0.3884,
+      "h3": 0.3864,
+      "h4": 0.3868,
+      "h5": 0.3871
+    },
+    "pre_expire_T_J": {},
+    "post_expire_T_J": {},
+    "expire_T_J_drop": {},
+    "mean_revoke_drop": 0.3872,
+    "mean_expire_drop": 0,
+    "T_I_zero_after_revoke": true
+  },
+  "2b_expire": {
+    "sub_experiment": "2b_expire",
+    "revoke_nodes": [],
+    "expire_nodes": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5"
+    ],
+    "revoke_at_cycle": 50,
+    "expire_at_cycle": 80,
+    "pre_revoke_T_J": {},
+    "post_revoke_T_J": {},
+    "revoke_T_J_drop": {},
+    "pre_expire_T_J": {
+      "h1": 0.5015036763306328,
+      "h2": 0.49981880799490885,
+      "h3": 0.4997283102627464,
+      "h4": 0.5010678769703575,
+      "h5": 0.5026547373886772
+    },
+    "post_expire_T_J": {
+      "h1": 0.17786851525306702,
+      "h2": 0.1784631311893463,
+      "h3": 0.179012268781662,
+      "h4": 0.17922931909561157,
+      "h5": 0.1781429648399353
+    },
+    "expire_T_J_drop": {
+      "h1": 0.3236,
+      "h2": 0.3214,
+      "h3": 0.3207,
+      "h4": 0.3218,
+      "h5": 0.3245
+    },
+    "mean_revoke_drop": 0,
+    "mean_expire_drop": 0.3224,
+    "T_I_zero_after_revoke": true
+  },
+  "2c_mixed": {
+    "sub_experiment": "2c_mixed",
+    "revoke_nodes": [
+      "h1",
+      "h2",
+      "h3"
+    ],
+    "expire_nodes": [
+      "h4",
+      "h5",
+      "h6"
+    ],
+    "revoke_at_cycle": 50,
+    "expire_at_cycle": 80,
+    "pre_revoke_T_J": {
+      "h1": 0.5650472361254413,
+      "h2": 0.5622528630900104,
+      "h3": 0.565871145169707
+    },
+    "post_revoke_T_J": {
+      "h1": 0.18588148057460785,
+      "h2": 0.18320614099502563,
+      "h3": 0.18224398791790009
+    },
+    "revoke_T_J_drop": {
+      "h1": 0.3792,
+      "h2": 0.379,
+      "h3": 0.3836
+    },
+    "pre_expire_T_J": {
+      "h4": 0.516209370052404,
+      "h5": 0.5209916473980613,
+      "h6": 0.5213076175804802
+    },
+    "post_expire_T_J": {
+      "h4": 0.18319696187973022,
+      "h5": 0.18330560624599457,
+      "h6": 0.18278349936008453
+    },
+    "expire_T_J_drop": {
+      "h4": 0.333,
+      "h5": 0.3377,
+      "h6": 0.3385
+    },
+    "mean_revoke_drop": 0.3806,
+    "mean_expire_drop": 0.3364,
+    "T_I_zero_after_revoke": true
+  }
+}

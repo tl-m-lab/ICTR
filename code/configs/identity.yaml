@@ -1,0 +1,71 @@
+# 身份配置文件 — 阶段 3-4 仿真用
+# IRB 模块在加载时对以下配置执行一致性校验
+
+nodes:
+  h1:
+    cert_type: "X.509"
+    ca_level: 3
+    cert_chain_length: 1
+    cert_valid_from: 0
+    cert_valid_until: 1000
+    last_auth_time: 0
+    auth_failures: 0
+    did_method: null
+
+  h2:
+    cert_type: "DID"
+    ca_level: 2
+    cert_chain_length: 2
+    cert_valid_from: 0
+    cert_valid_until: 800
+    last_auth_time: 0
+    auth_failures: 1
+    did_method: "did:key"
+
+  h3:
+    cert_type: null
+    ca_level: 0
+    cert_chain_length: 0
+    cert_valid_from: null
+    cert_valid_until: null
+    last_auth_time: null
+    auth_failures: null
+    did_method: null
+
+  h4:
+    cert_type: "X.509"
+    ca_level: 1
+    cert_chain_length: 3
+    cert_valid_from: 0
+    cert_valid_until: 600
+    last_auth_time: 0
+    auth_failures: 3
+    did_method: null
+
+  h5:
+    cert_type: "DID"
+    ca_level: 3
+    cert_chain_length: 1
+    cert_valid_from: 0
+    cert_valid_until: 1000
+    last_auth_time: 0
+    auth_failures: 0
+    did_method: "did:web"
+
+# 证书生命周期事件时间线
+certificate_events:
+  - {node: "h2", event: "revoke", time: 500}
+  - {node: "h5", event: "revoke", time: 800}
+  - {node: "h3", event: "reissue", time: 600, cert_type: "X.509", ca_level: 2}
+
+# 参数
+params:
+  T_global_I: 0.8
+  gamma: 0.01
+  f_max: 5
+  chain_len_max: 5
+  lambda_normal: 0.7
+  lambda_blind: 0.3
+  theta_threshold: 0.3
+  T_recovery: 50
+  W_obs: 5

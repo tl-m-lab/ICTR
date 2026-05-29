@@ -1,0 +1,237 @@
+certificate_events: []
+nodes:
+  h1:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 850
+    did_method: null
+    last_auth_time: 0
+  h10:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 550
+    did_method: null
+    last_auth_time: 0
+  h11:
+    auth_failures: 0
+    ca_level: 2
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 800
+    did_method: null
+    last_auth_time: 0
+  h12:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 920
+    did_method: null
+    last_auth_time: 0
+  h13:
+    auth_failures: 0
+    ca_level: 1
+    cert_chain_length: 1
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 250
+    did_method: null
+    last_auth_time: 0
+  h14:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 870
+    did_method: null
+    last_auth_time: 0
+  h15:
+    auth_failures: 0
+    ca_level: 2
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 700
+    did_method: null
+    last_auth_time: 0
+  h16:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 940
+    did_method: null
+    last_auth_time: 0
+  h17:
+    auth_failures: 0
+    ca_level: 2
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 780
+    did_method: null
+    last_auth_time: 0
+  h18:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 910
+    did_method: null
+    last_auth_time: 0
+  h19:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 630
+    did_method: null
+    last_auth_time: 0
+  h2:
+    auth_failures: 0
+    ca_level: 2
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 720
+    did_method: null
+    last_auth_time: 0
+  h20:
+    auth_failures: 0
+    ca_level: 2
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 820
+    did_method: null
+    last_auth_time: 0
+  h21:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 960
+    did_method: null
+    last_auth_time: 0
+  h22:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 890
+    did_method: null
+    last_auth_time: 0
+  h23:
+    auth_failures: 0
+    ca_level: 2
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 740
+    did_method: null
+    last_auth_time: 0
+  h24:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 930
+    did_method: null
+    last_auth_time: 0
+  h25:
+    auth_failures: 0
+    ca_level: 2
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 770
+    did_method: null
+    last_auth_time: 0
+  h3:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 950
+    did_method: null
+    last_auth_time: 0
+  h4:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 600
+    did_method: null
+    last_auth_time: 0
+  h5:
+    auth_failures: 0
+    ca_level: 2
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 900
+    did_method: null
+    last_auth_time: 0
+  h6:
+    auth_failures: 0
+    ca_level: 1
+    cert_chain_length: 1
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 300
+    did_method: null
+    last_auth_time: 0
+  h7:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 980
+    did_method: null
+    last_auth_time: 0
+  h8:
+    auth_failures: 0
+    ca_level: 2
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 750
+    did_method: null
+    last_auth_time: 0
+  h9:
+    auth_failures: 0
+    ca_level: 3
+    cert_chain_length: 2
+    cert_type: X.509
+    cert_valid_from: 0
+    cert_valid_until: 880
+    did_method: null
+    last_auth_time: 0
+params:
+  T_global_I: 0.8
+  T_recovery: 50
+  W_obs: 5
+  chain_len_max: 5
+  f_max: 5
+  gamma: 0.01
+  lambda_blind: 0.3
+  lambda_normal: 0.7
+  theta_threshold: 0.3

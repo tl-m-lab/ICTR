@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "path_match_rate": "1.0000 +/- 0.0000",
+    "mean_length_diff": "0.0000 +/- 0.0000",
+    "mean_trust_diff": "-0.1357 +/- 0.0014",
+    "joint_switches": "0.0 +/- 0.0",
+    "beh_switches": "0.0 +/- 0.0"
+  },
+  "per_seed": {
+    "42": {
+      "path_match_rate": 1.0,
+      "total_flow_pairs": 6000,
+      "mean_len_diff": 0.0,
+      "max_abs_len_diff": 0.0,
+      "mean_trust_diff": -0.13780759877976279,
+      "joint_switches": 0,
+      "beh_switches": 0
+    },
+    "123": {
+      "path_match_rate": 1.0,
+      "total_flow_pairs": 6000,
+      "mean_len_diff": 0.0,
+      "max_abs_len_diff": 0.0,
+      "mean_trust_diff": -0.13664104749140507,
+      "joint_switches": 0,
+      "beh_switches": 0
+    },
+    "456": {
+      "path_match_rate": 1.0,
+      "total_flow_pairs": 6000,
+      "mean_len_diff": 0.0,
+      "max_abs_len_diff": 0.0,
+      "mean_trust_diff": -0.1356209036702445,
+      "joint_switches": 0,
+      "beh_switches": 0
+    },
+    "789": {
+      "path_match_rate": 1.0,
+      "total_flow_pairs": 6000,
+      "mean_len_diff": 0.0,
+      "max_abs_len_diff": 0.0,
+      "mean_trust_diff": -0.13353236593141657,
+      "joint_switches": 0,
+      "beh_switches": 0
+    },
+    "1024": {
+      "path_match_rate": 1.0,
+      "total_flow_pairs": 6000,
+      "mean_len_diff": 0.0,
+      "max_abs_len_diff": 0.0,
+      "mean_trust_diff": -0.13512349144511218,
+      "joint_switches": 0,
+      "beh_switches": 0
+    }
+  }
+}

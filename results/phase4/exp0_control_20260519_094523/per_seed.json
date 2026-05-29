@@ -1,0 +1,40 @@
+{
+  "uniform": [
+    {
+      "generator": "uniform",
+      "seed": 42,
+      "kendall_tau": 1.0,
+      "spearman_rho": 1.0,
+      "false_positive_rate": 0.0
+    },
+    {
+      "generator": "uniform",
+      "seed": 123,
+      "kendall_tau": 1.0,
+      "spearman_rho": 1.0,
+      "false_positive_rate": 0.0
+    },
+    {
+      "generator": "uniform",
+      "seed": 456,
+      "kendall_tau": 1.0,
+      "spearman_rho": 1.0,
+      "false_positive_rate": 0.0
+    },
+    {
+      "generator": "uniform",
+      "seed": 789,
+      "kendall_tau": 1.0,
+      "spearman_rho": 1.0,
+      "false_positive_rate": 0.0
+    },
+    {
+      "generator": "uniform",
+      "seed": 1024,
+      "kendall_tau": 1.0,
+      "spearman_rho": 1.0,
+      "false_positive_rate": 0.0
+    }
+  ],
+  "realistic": []
+}

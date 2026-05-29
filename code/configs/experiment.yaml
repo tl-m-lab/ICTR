@@ -1,0 +1,41 @@
+# 实验参数配置
+
+experiment:
+  name: "M1-prototype"
+  description: "5 节点端到端原型验证"
+  random_seed: 42
+
+topology:
+  switch_count: 1
+  hosts_per_switch: 5
+  link_params:
+    bw: 10          # 链路带宽 (Mbps)
+    delay: "2ms"    # 链路延迟
+    loss: 0         # 丢包率 (%)
+
+ryu:
+  rest_api_host: "127.0.0.1"
+  rest_api_port: 8080
+  ofp_port: 6653
+
+inference:
+  T_infer: 5                     # 推理周期 (秒)
+  K_paths: 3                     # K 最短路径数量
+  L_gnn_layers: 2                # GNN 层数
+  d_hidden: 64                   # 隐层维度
+  dropout: 0.3
+
+training:
+  epochs: 200
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  patience: 20                   # 早停轮数
+  batch_size: 32
+
+results:
+  output_dir: "experiments/results"
+  log_interval: 10               # 日志记录间隔 (控制周期)
+
+trust:
+  path_aggregation: "product"    # "product" 或 "min"
+  gnn_variant: "GCN"             # "GCN" 或 "GAT"

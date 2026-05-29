@@ -1,0 +1,112 @@
+{
+  "3a_L1_only": {
+    "config": "3a_L1_only",
+    "description": "\u4ec5\u51c6\u5165\u63a7\u5236",
+    "layers": {
+      "L1": true,
+      "L2": false,
+      "L3": false
+    },
+    "isolation_coverage": 0.0,
+    "false_positive_rate": 0.0,
+    "isolation_latency_mean": -1,
+    "isolation_latencies": {
+      "h16": -101,
+      "h17": -101,
+      "h18": -101,
+      "h19": -101,
+      "h20": -101,
+      "h21": -101,
+      "h22": -101,
+      "h23": -101,
+      "h24": -101,
+      "h25": -101
+    },
+    "attackers_isolated": 0,
+    "total_attackers": 10
+  },
+  "3b_L1_L2": {
+    "config": "3b_L1_L2",
+    "description": "\u51c6\u5165+\u540a\u9500\u540c\u6b65",
+    "layers": {
+      "L1": true,
+      "L2": true,
+      "L3": false
+    },
+    "isolation_coverage": 0.0,
+    "false_positive_rate": 0.0,
+    "isolation_latency_mean": -1,
+    "isolation_latencies": {
+      "h16": -101,
+      "h17": -101,
+      "h18": -101,
+      "h19": -101,
+      "h20": -101,
+      "h21": -101,
+      "h22": -101,
+      "h23": -101,
+      "h24": -101,
+      "h25": -101
+    },
+    "attackers_isolated": 0,
+    "total_attackers": 10,
+    "non_revoked_T_J_mean": 0.5725,
+    "non_revoked_isolated": 0,
+    "non_revoked_total": 7
+  },
+  "3c_L1_L2_L3": {
+    "config": "3c_L1_L2_L3",
+    "description": "\u5b8c\u6574\u4e09\u5c42",
+    "layers": {
+      "L1": true,
+      "L2": true,
+      "L3": true
+    },
+    "isolation_coverage": 0.0,
+    "false_positive_rate": 0.0,
+    "isolation_latency_mean": -1,
+    "isolation_latencies": {
+      "h16": -101,
+      "h17": -101,
+      "h18": -101,
+      "h19": -101,
+      "h20": -101,
+      "h21": -101,
+      "h22": -101,
+      "h23": -101,
+      "h24": -101,
+      "h25": -101
+    },
+    "attackers_isolated": 0,
+    "total_attackers": 10,
+    "non_revoked_T_J_mean": 0.6279,
+    "non_revoked_isolated": 0,
+    "non_revoked_total": 7
+  },
+  "3d_behavior_only": {
+    "config": "3d_behavior_only",
+    "description": "\u7eaf\u884c\u4e3a(\u5bf9\u7167)",
+    "layers": {
+      "L1": false,
+      "L2": false,
+      "L3": false
+    },
+    "isolation_coverage": 0.0,
+    "false_positive_rate": 0.0,
+    "isolation_latency_mean": -1,
+    "isolation_latencies": {
+      "h16": -101,
+      "h17": -101,
+      "h18": -101,
+      "h19": -101,
+      "h20": -101,
+      "h21": -101,
+      "h22": -101,
+      "h23": -101,
+      "h24": -101,
+      "h25": -101
+    },
+    "attackers_isolated": 0,
+    "total_attackers": 10
+  }
+}

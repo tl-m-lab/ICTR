@@ -1,0 +1,42 @@
+{
+  "1a_standard": {
+    "sub_experiment": "1a_standard",
+    "description": "\u8bda\u5b9e\u6301\u8bc1+\u6076\u610f\u65e0\u8bc1(\u6807\u51c6)",
+    "honest_count": 20,
+    "malicious_nocert": 5,
+    "malicious_withcert": 0,
+    "isolated_malicious": [
+      "h21",
+      "h22",
+      "h23",
+      "h24",
+      "h25"
+    ],
+    "isolated_honest": [],
+    "isolation_coverage": 1.0,
+    "false_positive_rate": 0.0,
+    "nocert_have_zero_T_I": true
+  },
+  "1b_boundary": {
+    "sub_experiment": "1b_boundary",
+    "description": "\u8bda\u5b9e\u6301\u8bc1+\u6076\u610f\u65e0\u8bc1+\u6076\u610f\u6301\u8bc1(\u8fb9\u754c)",
+    "honest_count": 20,
+    "malicious_nocert": 3,
+    "malicious_withcert": 2,
+    "isolated_malicious": [
+      "h21",
+      "h22",
+      "h23"
+    ],
+    "isolated_honest": [],
+    "isolation_coverage": 0.6,
+    "false_positive_rate": 0.0,
+    "nocert_have_zero_T_I": true,
+    "certified_malicious_detection_latency": {
+      "h25": 27,
+      "h24": 31
+    },
+    "certified_malicious_detection_mean": 29.0,
+    "certified_malicious_detection_std": 2.8
+  }
+}

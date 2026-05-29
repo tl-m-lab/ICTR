@@ -1,0 +1,60 @@
+{
+  "experiment": "Exp0_control",
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024
+  ],
+  "uniform_tau": {
+    "mean": 1.0,
+    "std": 0.0,
+    "per_seed": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "uniform_rho": {
+    "mean": 1.0,
+    "std": 0.0,
+    "per_seed": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "uniform_fp": {
+    "mean": 0.0
+  },
+  "realistic_tau": {
+    "mean": 1.0,
+    "std": 0.0,
+    "per_seed": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "realistic_rho": {
+    "mean": 1.0,
+    "std": 0.0,
+    "per_seed": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "realistic_fp": {
+    "mean": 0.0
+  }
+}

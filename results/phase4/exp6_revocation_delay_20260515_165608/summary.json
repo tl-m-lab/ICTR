@@ -1,0 +1,56 @@
+{
+  "delay_0": {
+    "delay_cycles": 0,
+    "actual_revoke_at": 50,
+    "within_window": true,
+    "mean_pre_revoke_T_J": 0.5396,
+    "mean_post_revoke_T_J": 0.1734,
+    "mean_drop": 0.3661,
+    "drops": {
+      "h21": 0.3783,
+      "h22": 0.3575,
+      "h23": 0.358,
+      "h24": 0.3679,
+      "h25": 0.3689
+    }
+  },
+  "delay_5": {
+    "delay_cycles": 5,
+    "actual_revoke_at": 55,
+    "within_window": true,
+    "mean_pre_revoke_T_J": 0.619,
+    "mean_post_revoke_T_J": 0.2038,
+    "mean_drop": 0.4151,
+    "drops": {
+      "h21": 0.4381,
+      "h22": 0.4178,
+      "h23": 0.4125,
+      "h24": 0.412,
+      "h25": 0.3953
+    }
+  },
+  "delay_30": {
+    "delay_cycles": 30,
+    "actual_revoke_at": 80,
+    "within_window": true,
+    "mean_pre_revoke_T_J": 0.5673,
+    "mean_post_revoke_T_J": 0.1904,
+    "mean_drop": 0.3769,
+    "drops": {
+      "h21": 0.3973,
+      "h22": 0.372,
+      "h23": 0.3718,
+      "h24": 0.3798,
+      "h25": 0.3637
+    }
+  },
+  "delay_300": {
+    "delay_cycles": 300,
+    "actual_revoke_at": 350,
+    "within_window": false,
+    "note": "revocation at t=350 > cycles=150, event outside simulation window",
+    "mean_pre_revoke_T_J": null,
+    "mean_post_revoke_T_J": null,
+    "mean_drop": null
+  }
+}

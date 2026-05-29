@@ -1,0 +1,342 @@
+[
+  {
+    "seed": 42,
+    "result": {
+      "behavior_only": {
+        "mean_T_J_cold": 0.8282,
+        "mean_T_J_normal": 0.7256,
+        "cold_vs_normal_gap": -0.1026
+      },
+      "identity_only": {
+        "mean_T_J_cold": 0.0,
+        "mean_T_J_normal": 0.1046,
+        "cold_vs_normal_gap": 0.1046
+      },
+      "joint": {
+        "mean_T_J_cold": 0.2284,
+        "mean_T_J_normal": 0.5507,
+        "cold_vs_normal_gap": 0.3223
+      },
+      "joint_fixed_lambda": {
+        "mean_T_J_cold": 0.5013,
+        "mean_T_J_normal": 0.5371,
+        "cold_vs_normal_gap": 0.0359
+      },
+      "parameter_sensitivity": {
+        "T_global_I=0.6": {
+          "mean_T_I": 0.32,
+          "max_T_I": 0.32
+        },
+        "T_global_I=0.7": {
+          "mean_T_I": 0.3733,
+          "max_T_I": 0.3733
+        },
+        "T_global_I=0.8": {
+          "mean_T_I": 0.4267,
+          "max_T_I": 0.4267
+        },
+        "T_global_I=0.9": {
+          "mean_T_I": 0.48,
+          "max_T_I": 0.48
+        },
+        "gamma=0.005": {
+          "mean_T_I_at_t50": 0.2769
+        },
+        "gamma=0.01": {
+          "mean_T_I_at_t50": 0.2157
+        },
+        "gamma=0.02": {
+          "mean_T_I_at_t50": 0.1308
+        },
+        "lambda_blind=0.2": {
+          "behavior_weight_blind": 0.8,
+          "identity_weight_blind": 0.2
+        },
+        "lambda_blind=0.3": {
+          "behavior_weight_blind": 0.7,
+          "identity_weight_blind": 0.3
+        },
+        "lambda_blind=0.4": {
+          "behavior_weight_blind": 0.6,
+          "identity_weight_blind": 0.4
+        },
+        "lambda_blind=0.5": {
+          "behavior_weight_blind": 0.5,
+          "identity_weight_blind": 0.5
+        }
+      }
+    }
+  },
+  {
+    "seed": 123,
+    "result": {
+      "behavior_only": {
+        "mean_T_J_cold": 0.7826,
+        "mean_T_J_normal": 0.7217,
+        "cold_vs_normal_gap": -0.061
+      },
+      "identity_only": {
+        "mean_T_J_cold": 0.0,
+        "mean_T_J_normal": 0.1046,
+        "cold_vs_normal_gap": 0.1046
+      },
+      "joint": {
+        "mean_T_J_cold": 0.2488,
+        "mean_T_J_normal": 0.5435,
+        "cold_vs_normal_gap": 0.2948
+      },
+      "joint_fixed_lambda": {
+        "mean_T_J_cold": 0.5532,
+        "mean_T_J_normal": 0.5418,
+        "cold_vs_normal_gap": -0.0114
+      },
+      "parameter_sensitivity": {
+        "T_global_I=0.6": {
+          "mean_T_I": 0.32,
+          "max_T_I": 0.32
+        },
+        "T_global_I=0.7": {
+          "mean_T_I": 0.3733,
+          "max_T_I": 0.3733
+        },
+        "T_global_I=0.8": {
+          "mean_T_I": 0.4267,
+          "max_T_I": 0.4267
+        },
+        "T_global_I=0.9": {
+          "mean_T_I": 0.48,
+          "max_T_I": 0.48
+        },
+        "gamma=0.005": {
+          "mean_T_I_at_t50": 0.2769
+        },
+        "gamma=0.01": {
+          "mean_T_I_at_t50": 0.2157
+        },
+        "gamma=0.02": {
+          "mean_T_I_at_t50": 0.1308
+        },
+        "lambda_blind=0.2": {
+          "behavior_weight_blind": 0.8,
+          "identity_weight_blind": 0.2
+        },
+        "lambda_blind=0.3": {
+          "behavior_weight_blind": 0.7,
+          "identity_weight_blind": 0.3
+        },
+        "lambda_blind=0.4": {
+          "behavior_weight_blind": 0.6,
+          "identity_weight_blind": 0.4
+        },
+        "lambda_blind=0.5": {
+          "behavior_weight_blind": 0.5,
+          "identity_weight_blind": 0.5
+        }
+      }
+    }
+  },
+  {
+    "seed": 456,
+    "result": {
+      "behavior_only": {
+        "mean_T_J_cold": 0.7867,
+        "mean_T_J_normal": 0.7409,
+        "cold_vs_normal_gap": -0.0458
+      },
+      "identity_only": {
+        "mean_T_J_cold": 0.0,
+        "mean_T_J_normal": 0.1046,
+        "cold_vs_normal_gap": 0.1046
+      },
+      "joint": {
+        "mean_T_J_cold": 0.2277,
+        "mean_T_J_normal": 0.553,
+        "cold_vs_normal_gap": 0.3252
+      },
+      "joint_fixed_lambda": {
+        "mean_T_J_cold": 0.521,
+        "mean_T_J_normal": 0.5284,
+        "cold_vs_normal_gap": 0.0075
+      },
+      "parameter_sensitivity": {
+        "T_global_I=0.6": {
+          "mean_T_I": 0.32,
+          "max_T_I": 0.32
+        },
+        "T_global_I=0.7": {
+          "mean_T_I": 0.3733,
+          "max_T_I": 0.3733
+        },
+        "T_global_I=0.8": {
+          "mean_T_I": 0.4267,
+          "max_T_I": 0.4267
+        },
+        "T_global_I=0.9": {
+          "mean_T_I": 0.48,
+          "max_T_I": 0.48
+        },
+        "gamma=0.005": {
+          "mean_T_I_at_t50": 0.2769
+        },
+        "gamma=0.01": {
+          "mean_T_I_at_t50": 0.2157
+        },
+        "gamma=0.02": {
+          "mean_T_I_at_t50": 0.1308
+        },
+        "lambda_blind=0.2": {
+          "behavior_weight_blind": 0.8,
+          "identity_weight_blind": 0.2
+        },
+        "lambda_blind=0.3": {
+          "behavior_weight_blind": 0.7,
+          "identity_weight_blind": 0.3
+        },
+        "lambda_blind=0.4": {
+          "behavior_weight_blind": 0.6,
+          "identity_weight_blind": 0.4
+        },
+        "lambda_blind=0.5": {
+          "behavior_weight_blind": 0.5,
+          "identity_weight_blind": 0.5
+        }
+      }
+    }
+  },
+  {
+    "seed": 789,
+    "result": {
+      "behavior_only": {
+        "mean_T_J_cold": 0.8587,
+        "mean_T_J_normal": 0.7426,
+        "cold_vs_normal_gap": -0.1161
+      },
+      "identity_only": {
+        "mean_T_J_cold": 0.0,
+        "mean_T_J_normal": 0.1046,
+        "cold_vs_normal_gap": 0.1046
+      },
+      "joint": {
+        "mean_T_J_cold": 0.2559,
+        "mean_T_J_normal": 0.5629,
+        "cold_vs_normal_gap": 0.307
+      },
+      "joint_fixed_lambda": {
+        "mean_T_J_cold": 0.5363,
+        "mean_T_J_normal": 0.5425,
+        "cold_vs_normal_gap": 0.0062
+      },
+      "parameter_sensitivity": {
+        "T_global_I=0.6": {
+          "mean_T_I": 0.32,
+          "max_T_I": 0.32
+        },
+        "T_global_I=0.7": {
+          "mean_T_I": 0.3733,
+          "max_T_I": 0.3733
+        },
+        "T_global_I=0.8": {
+          "mean_T_I": 0.4267,
+          "max_T_I": 0.4267
+        },
+        "T_global_I=0.9": {
+          "mean_T_I": 0.48,
+          "max_T_I": 0.48
+        },
+        "gamma=0.005": {
+          "mean_T_I_at_t50": 0.2769
+        },
+        "gamma=0.01": {
+          "mean_T_I_at_t50": 0.2157
+        },
+        "gamma=0.02": {
+          "mean_T_I_at_t50": 0.1308
+        },
+        "lambda_blind=0.2": {
+          "behavior_weight_blind": 0.8,
+          "identity_weight_blind": 0.2
+        },
+        "lambda_blind=0.3": {
+          "behavior_weight_blind": 0.7,
+          "identity_weight_blind": 0.3
+        },
+        "lambda_blind=0.4": {
+          "behavior_weight_blind": 0.6,
+          "identity_weight_blind": 0.4
+        },
+        "lambda_blind=0.5": {
+          "behavior_weight_blind": 0.5,
+          "identity_weight_blind": 0.5
+        }
+      }
+    }
+  },
+  {
+    "seed": 1024,
+    "result": {
+      "behavior_only": {
+        "mean_T_J_cold": 0.8435,
+        "mean_T_J_normal": 0.7296,
+        "cold_vs_normal_gap": -0.1139
+      },
+      "identity_only": {
+        "mean_T_J_cold": 0.0,
+        "mean_T_J_normal": 0.1046,
+        "cold_vs_normal_gap": 0.1046
+      },
+      "joint": {
+        "mean_T_J_cold": 0.2467,
+        "mean_T_J_normal": 0.5304,
+        "cold_vs_normal_gap": 0.2837
+      },
+      "joint_fixed_lambda": {
+        "mean_T_J_cold": 0.5135,
+        "mean_T_J_normal": 0.5479,
+        "cold_vs_normal_gap": 0.0343
+      },
+      "parameter_sensitivity": {
+        "T_global_I=0.6": {
+          "mean_T_I": 0.32,
+          "max_T_I": 0.32
+        },
+        "T_global_I=0.7": {
+          "mean_T_I": 0.3733,
+          "max_T_I": 0.3733
+        },
+        "T_global_I=0.8": {
+          "mean_T_I": 0.4267,
+          "max_T_I": 0.4267
+        },
+        "T_global_I=0.9": {
+          "mean_T_I": 0.48,
+          "max_T_I": 0.48
+        },
+        "gamma=0.005": {
+          "mean_T_I_at_t50": 0.2769
+        },
+        "gamma=0.01": {
+          "mean_T_I_at_t50": 0.2157
+        },
+        "gamma=0.02": {
+          "mean_T_I_at_t50": 0.1308
+        },
+        "lambda_blind=0.2": {
+          "behavior_weight_blind": 0.8,
+          "identity_weight_blind": 0.2
+        },
+        "lambda_blind=0.3": {
+          "behavior_weight_blind": 0.7,
+          "identity_weight_blind": 0.3
+        },
+        "lambda_blind=0.4": {
+          "behavior_weight_blind": 0.6,
+          "identity_weight_blind": 0.4
+        },
+        "lambda_blind=0.5": {
+          "behavior_weight_blind": 0.5,
+          "identity_weight_blind": 0.5
+        }
+      }
+    }
+  }
+]

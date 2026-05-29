@@ -1,0 +1,178 @@
+{
+  "7a_ColdStart": {
+    "GCN-Behavior": {
+      "method": "GCN-Behavior",
+      "trust_scores": {
+        "h11": 0.7425949573516846,
+        "h12": 0.7443902492523193,
+        "h13": 0.7446606159210205,
+        "h14": 0.7407118678092957,
+        "h15": 0.7556015849113464,
+        "h16": 0.7866089344024658,
+        "h17": 0.7943603992462158,
+        "h18": 0.7536390423774719,
+        "h19": 0.7565446496009827,
+        "h20": 0.7578146457672119
+      },
+      "isolated": [],
+      "coverage": 0.0,
+      "false_positives": 0,
+      "honest_trust_mean": 0.7455918550491333,
+      "malicious_trust_mean": 0.7697935342788697
+    },
+    "GAT-Behavior": {
+      "method": "GAT-Behavior",
+      "trust_scores": {
+        "h11": 0.7126058340072632,
+        "h12": 0.7153142690658569,
+        "h13": 0.7158799171447754,
+        "h14": 0.7134167551994324,
+        "h15": 0.7210105657577515,
+        "h16": 0.7456182837486267,
+        "h17": 0.7508724927902222,
+        "h18": 0.7298535108566284,
+        "h19": 0.7297123074531555,
+        "h20": 0.730664849281311
+      },
+      "isolated": [],
+      "coverage": 0.0,
+      "false_positives": 0,
+      "honest_trust_mean": 0.7156454682350158,
+      "malicious_trust_mean": 0.7373442888259888
+    },
+    "SL_SubjLogic": {
+      "method": "SL (Subj. Logic)",
+      "trust_scores": {
+        "h11": 0.5,
+        "h12": 0.5,
+        "h13": 0.5,
+        "h14": 0.5,
+        "h15": 0.5,
+        "h16": 0.5,
+        "h17": 0.5,
+        "h18": 0.5,
+        "h19": 0.5,
+        "h20": 0.5
+      },
+      "isolated": [],
+      "coverage": 0.0,
+      "false_positives": 0,
+      "honest_trust_mean": 0.5,
+      "malicious_trust_mean": 0.5
+    },
+    "KL-Trust": {
+      "method": "KL-Trust",
+      "trust_scores": {
+        "h11": 0.5,
+        "h12": 0.5,
+        "h13": 0.5,
+        "h14": 0.5,
+        "h15": 0.5,
+        "h16": 0.5,
+        "h17": 0.5,
+        "h18": 0.5,
+        "h19": 0.5,
+        "h20": 0.5
+      },
+      "isolated": [],
+      "coverage": 0.0,
+      "false_positives": 0,
+      "honest_trust_mean": 0.5,
+      "malicious_trust_mean": 0.5
+    },
+    "Joint_Ours": {
+      "method": "Joint (Ours)",
+      "trust_scores": {
+        "h11": 0.6478164701461792,
+        "h12": 0.6490731744766235,
+        "h13": 0.6492624311447144,
+        "h14": 0.6464983074665069,
+        "h15": 0.6569211094379425,
+        "h16": 0.19665223360061646,
+        "h17": 0.19859009981155396,
+        "h18": 0.18840976059436798,
+        "h19": 0.18913616240024567,
+        "h20": 0.18945366144180298
+      },
+      "isolated": [
+        "h16",
+        "h17",
+        "h18",
+        "h19",
+        "h20"
+      ],
+      "coverage": 1.0,
+      "false_positives": 0,
+      "honest_trust_mean": 0.6499142985343933,
+      "malicious_trust_mean": 0.1924483835697174
+    }
+  },
+  "summary_7a": {
+    "GCN-Behavior": 0.0,
+    "GAT-Behavior": 0.0,
+    "SL": 0.0,
+    "KL-Trust": 0.0,
+    "Joint": 1.0
+  },
+  "7b_Revocation": {
+    "GCN-Behavior": {
+      "method": "GCN-Behavior",
+      "pre_revoke_mean": 0.7697935342788697,
+      "post_revoke_mean": 0.7697935342788697,
+      "delta_T": 0.0
+    },
+    "GAT-Behavior": {
+      "method": "GAT-Behavior",
+      "pre_revoke_mean": 0.7373442888259888,
+      "post_revoke_mean": 0.7373442888259888,
+      "delta_T": 0.0
+    },
+    "SL_SubjLogic": {
+      "method": "SL (Subj. Logic)",
+      "pre_revoke_mean": 0.4957,
+      "post_revoke_mean": 0.4957,
+      "delta_T": 0.0
+    },
+    "KL-Trust": {
+      "method": "KL-Trust",
+      "pre_revoke_mean": 0.0,
+      "post_revoke_mean": 0.0,
+      "delta_T": 0.0
+    },
+    "Joint_Ours": {
+      "method": "Joint (Ours)",
+      "pre_revoke_mean": 0.629,
+      "post_revoke_mean": 0.1967,
+      "delta_T": 0.4324
+    }
+  },
+  "summary_7b": {
+    "GCN-Behavior": 0.0,
+    "GAT-Behavior": 0.0,
+    "SL (Subj. Logic)": 0.0,
+    "KL-Trust": 0.0,
+    "Joint (Ours)": 0.4324
+  },
+  "7c_NormalOp": {
+    "GCN-Behavior": {
+      "kendall_tau": 1.0,
+      "spearman_rho": 1.0
+    },
+    "GAT-Behavior": {
+      "kendall_tau": 0.72,
+      "spearman_rho": 0.8346
+    },
+    "SL": {
+      "kendall_tau": 0.3963,
+      "spearman_rho": 0.4774
+    },
+    "KL-Trust": {
+      "kendall_tau": -0.0346,
+      "spearman_rho": -0.0416
+    },
+    "Joint": {
+      "kendall_tau": 1.0,
+      "spearman_rho": 1.0
+    }
+  }
+}

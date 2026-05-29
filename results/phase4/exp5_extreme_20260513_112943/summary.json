@@ -1,0 +1,98 @@
+{
+  "5a_equal_cert": {
+    "sub_experiment": "5a_equal_cert",
+    "description": "\u6076\u610f\u8bc1\u4e66\u7b49\u7ea7=\u8bda\u5b9e(\u63a7\u5236\u53d8\u91cf)",
+    "honest_CA": 2,
+    "malicious_CA": 2,
+    "miss_isolation_rate": 1.0,
+    "isolation_coverage": 0.0,
+    "kendall_tau": 1.0,
+    "spearman_rho": 1.0
+  },
+  "5b_higher_cert": {
+    "sub_experiment": "5b_higher_cert",
+    "description": "\u6076\u610f\u8bc1\u4e66\u7b49\u7ea7>\u8bda\u5b9e(\u6700\u4e0d\u5229)",
+    "honest_CA": 1,
+    "malicious_CA": 3,
+    "miss_isolation_rate": 1.0,
+    "isolation_coverage": 0.0,
+    "kendall_tau": 1.0,
+    "spearman_rho": 1.0
+  },
+  "5c_lift_analysis": {
+    "miss_isolation_rate": 0.1,
+    "lift_details": [
+      {
+        "node": "h1",
+        "T_B": 0.1,
+        "T_J": 0.198,
+        "lift": 0.098,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h2",
+        "T_B": 0.1889,
+        "T_J": 0.2602,
+        "lift": 0.0713,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h3",
+        "T_B": 0.2778,
+        "T_J": 0.3225,
+        "lift": 0.0447,
+        "escaped_isolation": true
+      },
+      {
+        "node": "h4",
+        "T_B": 0.3667,
+        "T_J": 0.3847,
+        "lift": 0.018,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h5",
+        "T_B": 0.4556,
+        "T_J": 0.4469,
+        "lift": -0.0087,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h6",
+        "T_B": 0.5445,
+        "T_J": 0.5091,
+        "lift": -0.0353,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h7",
+        "T_B": 0.6334,
+        "T_J": 0.5714,
+        "lift": -0.062,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h8",
+        "T_B": 0.7223,
+        "T_J": 0.6336,
+        "lift": -0.0887,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h9",
+        "T_B": 0.8112,
+        "T_J": 0.6958,
+        "lift": -0.1154,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h10",
+        "T_B": 0.9001,
+        "T_J": 0.7581,
+        "lift": -0.142,
+        "escaped_isolation": false
+      }
+    ],
+    "threshold": 0.3
+  }
+}

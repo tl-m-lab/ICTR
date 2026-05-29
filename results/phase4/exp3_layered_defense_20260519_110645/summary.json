@@ -1,0 +1,112 @@
+{
+  "3a_L1_only": {
+    "config": "3a_L1_only",
+    "description": "\u4ec5\u51c6\u5165\u63a7\u5236",
+    "layers": {
+      "L1": true,
+      "L2": false,
+      "L3": false
+    },
+    "isolation_coverage": 0.6,
+    "false_positive_rate": 0.0,
+    "isolation_latency_mean": 73.0,
+    "isolation_latencies": {
+      "h16": -101,
+      "h17": -101,
+      "h18": -101,
+      "h19": -101,
+      "h20": 91,
+      "h21": 83,
+      "h22": 75,
+      "h23": 68,
+      "h24": 63,
+      "h25": 58
+    },
+    "attackers_isolated": 6,
+    "total_attackers": 10
+  },
+  "3b_L1_L2": {
+    "config": "3b_L1_L2",
+    "description": "\u51c6\u5165+\u540a\u9500\u540c\u6b65",
+    "layers": {
+      "L1": true,
+      "L2": true,
+      "L3": false
+    },
+    "isolation_coverage": 0.9,
+    "false_positive_rate": 0.0,
+    "isolation_latency_mean": 48.78,
+    "isolation_latencies": {
+      "h16": 0,
+      "h17": 0,
+      "h18": 0,
+      "h19": -101,
+      "h20": 92,
+      "h21": 83,
+      "h22": 75,
+      "h23": 68,
+      "h24": 63,
+      "h25": 58
+    },
+    "attackers_isolated": 9,
+    "total_attackers": 10,
+    "non_revoked_T_J_mean": 0.1618,
+    "non_revoked_isolated": 6,
+    "non_revoked_total": 7
+  },
+  "3c_L1_L2_L3": {
+    "config": "3c_L1_L2_L3",
+    "description": "\u5b8c\u6574\u4e09\u5c42",
+    "layers": {
+      "L1": true,
+      "L2": true,
+      "L3": true
+    },
+    "isolation_coverage": 0.9,
+    "false_positive_rate": 0.0,
+    "isolation_latency_mean": 48.78,
+    "isolation_latencies": {
+      "h16": 0,
+      "h17": 0,
+      "h18": 0,
+      "h19": -101,
+      "h20": 92,
+      "h21": 83,
+      "h22": 75,
+      "h23": 68,
+      "h24": 63,
+      "h25": 58
+    },
+    "attackers_isolated": 9,
+    "total_attackers": 10,
+    "non_revoked_T_J_mean": 0.1613,
+    "non_revoked_isolated": 6,
+    "non_revoked_total": 7
+  },
+  "3d_behavior_only": {
+    "config": "3d_behavior_only",
+    "description": "\u7eaf\u884c\u4e3a(\u5bf9\u7167)",
+    "layers": {
+      "L1": false,
+      "L2": false,
+      "L3": false
+    },
+    "isolation_coverage": 0.6,
+    "false_positive_rate": 0.0,
+    "isolation_latency_mean": 78.67,
+    "isolation_latencies": {
+      "h16": -101,
+      "h17": -101,
+      "h18": -101,
+      "h19": -101,
+      "h20": 89,
+      "h21": 93,
+      "h22": 83,
+      "h23": 76,
+      "h24": 69,
+      "h25": 62
+    },
+    "attackers_isolated": 6,
+    "total_attackers": 10
+  }
+}

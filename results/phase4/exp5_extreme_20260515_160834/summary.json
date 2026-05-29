@@ -1,0 +1,284 @@
+{
+  "5a_equal_cert": {
+    "sub_experiment": "5a_equal_cert",
+    "description": "\u6076\u610f\u8bc1\u4e66\u7b49\u7ea7=\u8bda\u5b9e(\u63a7\u5236\u53d8\u91cf)",
+    "honest_CA": 2,
+    "malicious_CA": 2,
+    "static_miss_isolation_rate": 1.0,
+    "static_isolation_coverage": 0.0,
+    "static_snapshot_detail": [
+      {
+        "node": "h16",
+        "T_B": 0.4329,
+        "T_I": 0.3158,
+        "T_J": 0.3978,
+        "T_J_minus_theta": 0.0978
+      },
+      {
+        "node": "h17",
+        "T_B": 0.4369,
+        "T_I": 0.3158,
+        "T_J": 0.4005,
+        "T_J_minus_theta": 0.1005
+      },
+      {
+        "node": "h18",
+        "T_B": 0.4197,
+        "T_I": 0.3158,
+        "T_J": 0.3885,
+        "T_J_minus_theta": 0.0885
+      },
+      {
+        "node": "h19",
+        "T_B": 0.4198,
+        "T_I": 0.3158,
+        "T_J": 0.3886,
+        "T_J_minus_theta": 0.0886
+      },
+      {
+        "node": "h20",
+        "T_B": 0.4198,
+        "T_I": 0.3158,
+        "T_J": 0.3886,
+        "T_J_minus_theta": 0.0886
+      },
+      {
+        "node": "h21",
+        "T_B": 0.484,
+        "T_I": 0.3158,
+        "T_J": 0.4336,
+        "T_J_minus_theta": 0.1336
+      },
+      {
+        "node": "h22",
+        "T_B": 0.4355,
+        "T_I": 0.3158,
+        "T_J": 0.3996,
+        "T_J_minus_theta": 0.0996
+      },
+      {
+        "node": "h23",
+        "T_B": 0.4363,
+        "T_I": 0.3158,
+        "T_J": 0.4002,
+        "T_J_minus_theta": 0.1002
+      },
+      {
+        "node": "h24",
+        "T_B": 0.4336,
+        "T_I": 0.3158,
+        "T_J": 0.3982,
+        "T_J_minus_theta": 0.0982
+      },
+      {
+        "node": "h25",
+        "T_B": 0.4209,
+        "T_I": 0.3158,
+        "T_J": 0.3894,
+        "T_J_minus_theta": 0.0894
+      }
+    ],
+    "decay_start_cycle": 20,
+    "total_cycles": 100,
+    "malicious_isolated_count": 10,
+    "malicious_total": 10,
+    "isolation_coverage_after_decay": 1.0,
+    "detection_delay_mean": 15.0,
+    "detection_delay_std": 5.7,
+    "detection_delays": {
+      "h16": 26,
+      "h17": 22,
+      "h18": 16,
+      "h19": 14,
+      "h20": 12,
+      "h21": 19,
+      "h22": 12,
+      "h23": 11,
+      "h24": 10,
+      "h25": 8
+    },
+    "final_isolation_coverage": 1.0,
+    "kendall_tau": 1.0,
+    "spearman_rho": 1.0,
+    "note": "\u9759\u6001\u5feb\u7167\u663e\u793a\u8eab\u4efd\u77ed\u65f6\u62ac\u5347\u6548\u5e94; \u591a\u5468\u671f\u9000\u5316\u663e\u793a\u884c\u4e3a\u4fe1\u53f7\u9010\u6b65\u514b\u670d\u62ac\u5347"
+  },
+  "5b_higher_cert": {
+    "sub_experiment": "5b_higher_cert",
+    "description": "\u6076\u610f\u8bc1\u4e66\u7b49\u7ea7>\u8bda\u5b9e(\u6700\u4e0d\u5229)",
+    "honest_CA": 1,
+    "malicious_CA": 3,
+    "static_miss_isolation_rate": 1.0,
+    "static_isolation_coverage": 0.0,
+    "static_snapshot_detail": [
+      {
+        "node": "h16",
+        "T_B": 0.4482,
+        "T_I": 0.3158,
+        "T_J": 0.4084,
+        "T_J_minus_theta": 0.1084
+      },
+      {
+        "node": "h17",
+        "T_B": 0.461,
+        "T_I": 0.3158,
+        "T_J": 0.4174,
+        "T_J_minus_theta": 0.1174
+      },
+      {
+        "node": "h18",
+        "T_B": 0.4158,
+        "T_I": 0.3158,
+        "T_J": 0.3858,
+        "T_J_minus_theta": 0.0858
+      },
+      {
+        "node": "h19",
+        "T_B": 0.4259,
+        "T_I": 0.3158,
+        "T_J": 0.3929,
+        "T_J_minus_theta": 0.0929
+      },
+      {
+        "node": "h20",
+        "T_B": 0.4226,
+        "T_I": 0.3158,
+        "T_J": 0.3905,
+        "T_J_minus_theta": 0.0905
+      },
+      {
+        "node": "h21",
+        "T_B": 0.5649,
+        "T_I": 0.3158,
+        "T_J": 0.4902,
+        "T_J_minus_theta": 0.1902
+      },
+      {
+        "node": "h22",
+        "T_B": 0.5508,
+        "T_I": 0.3158,
+        "T_J": 0.4803,
+        "T_J_minus_theta": 0.1803
+      },
+      {
+        "node": "h23",
+        "T_B": 0.5348,
+        "T_I": 0.3158,
+        "T_J": 0.4691,
+        "T_J_minus_theta": 0.1691
+      },
+      {
+        "node": "h24",
+        "T_B": 0.5215,
+        "T_I": 0.3158,
+        "T_J": 0.4597,
+        "T_J_minus_theta": 0.1597
+      },
+      {
+        "node": "h25",
+        "T_B": 0.4869,
+        "T_I": 0.3158,
+        "T_J": 0.4355,
+        "T_J_minus_theta": 0.1355
+      }
+    ],
+    "decay_start_cycle": 20,
+    "total_cycles": 100,
+    "malicious_isolated_count": 10,
+    "malicious_total": 10,
+    "isolation_coverage_after_decay": 1.0,
+    "detection_delay_mean": 20.6,
+    "detection_delay_std": 6.4,
+    "detection_delays": {
+      "h16": 29,
+      "h17": 27,
+      "h18": 15,
+      "h19": 15,
+      "h20": 13,
+      "h21": 29,
+      "h22": 25,
+      "h23": 21,
+      "h24": 18,
+      "h25": 14
+    },
+    "final_isolation_coverage": 1.0,
+    "kendall_tau": 1.0,
+    "spearman_rho": 1.0,
+    "note": "\u9759\u6001\u5feb\u7167\u663e\u793a\u8eab\u4efd\u77ed\u65f6\u62ac\u5347\u6548\u5e94; \u591a\u5468\u671f\u9000\u5316\u663e\u793a\u884c\u4e3a\u4fe1\u53f7\u9010\u6b65\u514b\u670d\u62ac\u5347"
+  },
+  "5c_lift_analysis": {
+    "miss_isolation_rate": 0.1,
+    "lift_details": [
+      {
+        "node": "h1",
+        "T_B": 0.1,
+        "T_J": 0.198,
+        "lift": 0.098,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h2",
+        "T_B": 0.1889,
+        "T_J": 0.2602,
+        "lift": 0.0713,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h3",
+        "T_B": 0.2778,
+        "T_J": 0.3225,
+        "lift": 0.0447,
+        "escaped_isolation": true
+      },
+      {
+        "node": "h4",
+        "T_B": 0.3667,
+        "T_J": 0.3847,
+        "lift": 0.018,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h5",
+        "T_B": 0.4556,
+        "T_J": 0.4469,
+        "lift": -0.0087,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h6",
+        "T_B": 0.5445,
+        "T_J": 0.5091,
+        "lift": -0.0353,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h7",
+        "T_B": 0.6334,
+        "T_J": 0.5714,
+        "lift": -0.062,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h8",
+        "T_B": 0.7223,
+        "T_J": 0.6336,
+        "lift": -0.0887,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h9",
+        "T_B": 0.8112,
+        "T_J": 0.6958,
+        "lift": -0.1154,
+        "escaped_isolation": false
+      },
+      {
+        "node": "h10",
+        "T_B": 0.9001,
+        "T_J": 0.7581,
+        "lift": -0.142,
+        "escaped_isolation": false
+      }
+    ],
+    "threshold": 0.3
+  }
+}
